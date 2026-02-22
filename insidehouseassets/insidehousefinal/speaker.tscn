@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://pcgx1atl33ll"]
+
+[ext_resource type="ArrayMesh" uid="uid://ca2bq4oy20lyp" path="res://insidehouseassets/speaker.obj" id="1_dqy5u"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_k8tj5"]
+points = PackedVector3Array(-0.148, 1.69198e-17, 3.60956e-16, 0, 1.69198e-17, 3.60956e-16, -0.148, 1.69198e-17, 0.148, -0.148, 0.238401, 3.60956e-16, 0, 1.69198e-17, 0.148, 0, 0.238401, 3.60956e-16, -0.148, 0.6364, 0.148, -0.148, 0.6364, 0.0147913, 0, 0.6364, 0.148, 0, 0.6364, 0.0147913)
+
+[node name="speaker" type="StaticBody3D"]
+
+[node name="Speaker" type="MeshInstance3D" parent="."]
+mesh = ExtResource("1_dqy5u")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("ConvexPolygonShape3D_k8tj5")

@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3 uid="uid://rtc4mljqycc0"]
+
+[ext_resource type="ArrayMesh" uid="uid://c4f38lc6vvs31" path="res://maingameassets/roads/construction-barrier.obj" id="1_dsejk"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_2151p"]
+points = PackedVector3Array(-0.0525, 0, -0.1125, -0.0525, 0.028746, -0.1125, 0.0525, 0, -0.1125, -0.0525, 0, 0.1125, -0.0337529, 0.118738, -0.1125, -0.0525, 0.028746, 0.1125, 0.0525, 0.028746, -0.1125, 0.0525, 0, 0.1125, 0.0337427, 0.118738, -0.1125, -0.0337529, 0.118738, 0.1125, 0.0525, 0.028746, 0.1125, 0.0337427, 0.118738, 0.1125)
+
+[node name="roadblock" type="StaticBody3D"]
+
+[node name="Construction-barrier" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00277692, 0.00327736, -0.000699997)
+mesh = ExtResource("1_dsejk")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("ConvexPolygonShape3D_2151p")

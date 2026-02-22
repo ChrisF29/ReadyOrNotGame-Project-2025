@@ -1,0 +1,16 @@
+[gd_scene load_steps=3 format=3 uid="uid://bwqw0vb31i50h"]
+
+[ext_resource type="PackedScene" uid="uid://lmj4rk5aqule" path="res://maingameassets/nature/environment/Flower_3_Group.gltf" id="1_hsnw0"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_5qowg"]
+radius = 0.422289
+
+[node name="flowers1" type="StaticBody3D"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.10491, 0.972043, 0.0402668)
+shape = SubResource("CapsuleShape3D_5qowg")
+
+[node name="Flower_3_Group2" parent="." instance=ExtResource("1_hsnw0")]
+
+[editable path="Flower_3_Group2"]

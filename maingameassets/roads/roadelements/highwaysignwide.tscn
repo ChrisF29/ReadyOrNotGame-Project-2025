@@ -1,0 +1,26 @@
+[gd_scene load_steps=5 format=3 uid="uid://4ornfim2oqie"]
+
+[ext_resource type="ArrayMesh" uid="uid://djik6jesvhn0t" path="res://maingameassets/roads/sign-highway-wide.obj" id="1_l1gi2"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_m6xji"]
+points = PackedVector3Array(-0.0200891, 0.563483, 0.428587, 0.0275082, 0.134949, 0.507937, -0.035959, 0.134949, 0.507937, 0.0275082, -0.00793654, 0.444457, 0.0275082, 0.611111, 0.492051, -0.035959, -0.00793654, 0.444457, 0.0275082, 0.611111, 0.428587, -0.0200891, 0.611111, 0.492051, 0.0275082, -0.00793654, 0.507937, -0.035959, -0.00793654, 0.507937, -0.0200891, 0.611111, 0.428587, -0.035959, 0.134949, 0.444457, 0.0275082, 0.563483, 0.428587)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_m7s7k"]
+points = PackedVector3Array(0.0116243, 0.722196, 0.41263, -0.0518351, 0.452381, -0.41263, -0.115323, 0.515899, -0.41263, 0.0116243, 0.452381, 0.41263, -0.115323, 0.484153, 0.41263, -0.0518351, 0.722196, -0.41263, 0.0274927, 0.563519, -0.428571, -0.0518351, 0.722196, 0.41263, 0.0116243, 0.722196, -0.41263, 0.0116243, 0.452381, -0.41263, 0.0274927, 0.611085, 0.428571, -0.0518351, 0.452381, 0.41263, -0.115323, 0.515899, 0.41263, -0.115323, 0.484153, -0.41263, 0.0274927, 0.563519, 0.428571, 0.0274927, 0.611085, -0.428571)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_litty"]
+points = PackedVector3Array(-0.035959, -0.00793654, -0.507937, 0.0275082, 0.611111, -0.428587, -0.0200891, 0.611111, -0.428587, 0.0275082, -0.00793654, -0.444457, 0.0275082, 0.611111, -0.492051, -0.035959, -0.00793654, -0.444457, 0.0275082, -0.00793654, -0.507937, -0.0200891, 0.611111, -0.492051, -0.035959, 0.134949, -0.507937, 0.0275082, 0.134949, -0.507937, -0.035959, 0.134949, -0.444457, 0.0275082, 0.563483, -0.428587, -0.0200891, 0.563483, -0.428587)
+
+[node name="highwaysignwide" type="StaticBody3D"]
+
+[node name="Sign-highway-wide" type="MeshInstance3D" parent="."]
+mesh = ExtResource("1_l1gi2")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="."]
+shape = SubResource("ConvexPolygonShape3D_m6xji")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="."]
+shape = SubResource("ConvexPolygonShape3D_m7s7k")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("ConvexPolygonShape3D_litty")

@@ -1,0 +1,16 @@
+[gd_scene load_steps=3 format=3 uid="uid://deobr42bs2234"]
+
+[ext_resource type="ArrayMesh" uid="uid://b0y8ijgl0yceh" path="res://maingameassets/buildings/buildingfarm/TowerWindmill.obj" id="1_y3h04"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_7utoj"]
+height = 1.79346
+radius = 0.431641
+
+[node name="towerwindmill" type="StaticBody3D"]
+
+[node name="TowerWindmill" type="MeshInstance3D" parent="."]
+mesh = ExtResource("1_y3h04")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 0, 4.48364, 0)
+shape = SubResource("CylinderShape3D_7utoj")

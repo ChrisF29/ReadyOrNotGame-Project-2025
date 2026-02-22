@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://jk1x7wsiyv8l"]
+
+[ext_resource type="ArrayMesh" uid="uid://2v2atb8berfi" path="res://maingameassets/roads/road-curve.obj" id="1_xydxd"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_13x1x"]
+points = PackedVector3Array(-1, 0, -1, -1, 0, 0, -1, 0.02, -1, -0.739037, 0, -0.982968, -1, 0.02, 0, 0, 0, 1, -0.739037, 0.02, -0.982968, -0.482381, 0, -0.931872, 0, 0.02, 1, 1, 0, 1, -0.482381, 0.02, -0.931872, -0.23473, 0, -0.847886, 1, 0.02, 1, 0.982772, 0, 0.738841, -0.23473, 0.02, -0.847886, 0, 0, -0.732185, 0.982772, 0.02, 0.738841, 0.931676, 0, 0.482185, 0, 0.02, -0.732185, 0.217502, 0, -0.586727, 0.931676, 0.02, 0.482185, 0.84769, 0, 0.234534, 0.217502, 0.02, -0.586727, 0.414056, 0, -0.414252, 0.84769, 0.02, 0.234534, 0.731989, 0, 0, 0.414056, 0.02, -0.414252, 0.586531, 0, -0.217698, 0.731989, 0.02, 0, 0.586531, 0.02, -0.217698)
+
+[node name="roadcurve" type="StaticBody3D"]
+
+[node name="Road-curve" type="MeshInstance3D" parent="."]
+mesh = ExtResource("1_xydxd")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("ConvexPolygonShape3D_13x1x")

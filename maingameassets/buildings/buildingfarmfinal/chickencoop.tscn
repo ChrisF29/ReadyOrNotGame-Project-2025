@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://du8u7pdo518my"]
+
+[ext_resource type="ArrayMesh" uid="uid://bnhb7tyxqi3hl" path="res://maingameassets/buildings/buildingfarm/ChickenCoop.obj" id="1_rvtef"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_vf16t"]
+points = PackedVector3Array(-0.884224, 1.16361, -0.947922, -0.803403, 1.13734, -0.947922, -0.792799, 0.245785, -0.79274, -1.20256, -0.00187796, -0.231259, -0.884224, 1.16361, 0.963391, -0.539024, 1.54044, -0.947922, 0.803131, 1.13734, -0.947922, -0.680167, -0.002965, -0.65316, 0.792528, 0.245785, -0.79274, -1.20256, -0.00187796, 0.226697, -0.792799, 0.245785, 0.792606, -0.23129, -0.00187796, 1.20607, -0.539024, 1.54044, 0.963391, -0.00013566, 1.84789, -0.947922, 0.883953, 1.16361, -0.947922, -0.680167, -0.002965, 0.649021, 0.679896, -0.002965, -0.65316, 1.20465, -0.00187796, -0.226831, 0.226542, -0.00187796, 1.20607, -0.00013566, 1.84789, 0.963391, 0.538753, 1.54044, -0.947922, 0.883953, 1.16361, 0.963391, 0.679896, -0.002965, 0.649021, 1.20465, -0.00187796, 0.230914, 0.792528, 0.245785, 0.792606, 0.538753, 1.54044, 0.963391)
+
+[node name="chickencoop" type="StaticBody3D"]
+
+[node name="ChickenCoop" type="MeshInstance3D" parent="."]
+mesh = ExtResource("1_rvtef")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("ConvexPolygonShape3D_vf16t")

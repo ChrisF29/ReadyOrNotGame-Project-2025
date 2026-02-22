@@ -1,0 +1,21 @@
+[gd_scene load_steps=5 format=3 uid="uid://n4yrkgp7stow"]
+
+[ext_resource type="ArrayMesh" uid="uid://doiiey6gh2ef" path="res://maingameassets/buildings/buildingsnormal/Shop.obj" id="1_hh05j"]
+[ext_resource type="Texture2D" uid="uid://buwyaabd2a02t" path="res://maingameassets/buildings/buildingsnormal/Shop.png" id="2_yeydf"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_016an"]
+albedo_texture = ExtResource("2_yeydf")
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_fycjr"]
+size = Vector3(10.8359, 7.09027, 7.54689)
+
+[node name="Shop" type="StaticBody3D"]
+
+[node name="Shop" type="MeshInstance3D" parent="."]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 0.0341799, 0, -0.138956)
+mesh = ExtResource("1_hh05j")
+surface_material_override/0 = SubResource("StandardMaterial3D_016an")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0165253, 3.55542, -0.114677)
+shape = SubResource("BoxShape3D_fycjr")

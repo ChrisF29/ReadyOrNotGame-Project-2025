@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://c6ljtuo1bmuqy"]
+
+[ext_resource type="ArrayMesh" uid="uid://ddo07h2ma3om" path="res://maingameassets/nature/Park/fence_planks.obj" id="1_salhi"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_tgflj"]
+points = PackedVector3Array(0.429914, 0.345027, 0.499991, 0.5, 0.282918, 0.5259, 0.429914, 0.345027, 0.43, -0.430012, 0.345027, 0.499991, 0.5, 0.0620752, 0.5259, 0.5, 0.282918, 0.499991, -0.5, 0.282918, 0.5259, 0.429914, 0, 0.43, -0.430012, 0.345027, 0.43, 0.429914, 0, 0.499991, 0.5, 0.0620752, 0.499991, -0.5, 0.0620752, 0.5259, -0.5, 0.282918, 0.499991, -0.430012, 0, 0.43, -0.430012, 0, 0.499991, -0.5, 0.0620752, 0.499991)
+
+[node name="fencepark" type="StaticBody3D"]
+
+[node name="FencePlanks" type="MeshInstance3D" parent="."]
+mesh = ExtResource("1_salhi")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("ConvexPolygonShape3D_tgflj")

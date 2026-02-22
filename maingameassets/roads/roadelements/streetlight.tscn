@@ -1,0 +1,104 @@
+[gd_scene load_steps=16 format=3 uid="uid://ckqdqq7ba0m17"]
+
+[ext_resource type="ArrayMesh" uid="uid://cgxoy5bb8dam4" path="res://maingameassets/roads/light-curved.obj" id="1_534ju"]
+[ext_resource type="Script" uid="uid://7jbm3i7co1sb" path="res://scripts/streetlight.gd" id="1_uvn7e"]
+[ext_resource type="AudioStream" uid="uid://b2qxnkhhj6xr6" path="res://Sounds/682068__pnmcarrierailfan__explosive-electric-accent.mp3" id="2_eiqrs"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_eiqrs"]
+points = PackedVector3Array(0.0151786, 0.656238, -0.0259012, -0.0169643, 0.597329, -0.0259012, -0.0169643, 0.645526, -0.0848088, 0.0151786, 0.645526, -0.0848088, -0.0169643, 0.677671, -0.0740893, 0.0151786, 0.597329, 0.0115872, -0.0169643, 0.63483, -0.00448209, 0.0151786, 0.677671, -0.0901686, 0.0151786, 0.597329, -0.0259012, -0.0169643, 0.597329, 0.0115872, -0.0169643, 0.666951, -0.0419506, -0.0169643, 0.677671, -0.0901686, 0.0151786, 0.677671, -0.0740893, 0.0151786, 0.63483, -0.00448209, 0.0151786, 0.650882, -0.0901686, 0.0151786, 0.602693, 0.0115872, 0.0151786, 0.666951, -0.0419506, -0.0169643, 0.650882, -0.0901686, -0.0169643, 0.656238, -0.0259012, -0.0169643, 0.602693, 0.0115872)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_uvn7e"]
+points = PackedVector3Array(-0.0224902, 0.653487, -0.139961, 0.0258929, 0.677679, -0.127693, 0.0205336, 0.677679, -0.106266, -0.0276786, 0.677679, -0.202668, 0.0258929, 0.650893, -0.202668, 0.0151744, 0.650893, -0.0901896, -0.0169601, 0.677679, -0.0901896, 0.0258929, 0.677679, -0.202668, -0.0276786, 0.650893, -0.202668, -0.0169601, 0.650893, -0.0901896, 0.0258929, 0.650893, -0.127693, 0.0151744, 0.677679, -0.0901896, -0.0223214, 0.675, -0.140011, 0.0205336, 0.650893, -0.106266)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_owhs6"]
+points = PackedVector3Array(-0.0169643, 0.581188, -0.0205357, 0.0151786, 0.581188, 0.0169643, 0.0151786, 0.597321, 0.0116051, 0.0154465, 0.138214, -0.0153997, -0.018003, 0.127296, 0.0181761, -0.0169643, 0.581188, 0.0169643, 0.0162173, 0.127296, 0.0181761, -0.0179348, 0.128261, -0.0159851, 0.0151786, 0.597321, -0.0205357, -0.0169643, 0.597321, -0.0205357, -0.0169643, 0.597321, 0.0116051, 0.0151786, 0.581188, -0.0205357)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_md2lf"]
+points = PackedVector3Array(0.0205336, 0.136598, 0.0223193, -0.0276786, -0.00267857, -0.0258928, -0.0276786, -0.00267857, 0.0276786, 0.0258929, -0.00267857, 0.0276786, 0.0258929, 0.120514, -0.0258928, -0.0223193, 0.136598, -0.0205336, -0.0276786, 0.115162, 0.0276786, 0.0249008, 1.38778e-17, -0.0249008, -0.0276786, 0.115162, -0.0258928, 0.0258929, 0.115162, 0.0276786, 0.0205336, 0.141964, -0.0205336, -0.0223193, 0.136598, 0.0223193, -0.0169601, 0.141964, -0.0205336, 0.0205336, 0.141964, 0.0169601, -0.0223193, 0.120514, -0.0258928, 0.0258929, 0.120514, 0.0223193)
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_534ju"]
+
+[sub_resource type="Curve" id="Curve_uvn7e"]
+_limits = [0.0, 200.0, 0.0, 1.0]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(1, 1), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_uvn7e"]
+curve = SubResource("Curve_uvn7e")
+
+[sub_resource type="Gradient" id="Gradient_owhs6"]
+offsets = PackedFloat32Array(0, 0.534743, 1)
+colors = PackedColorArray(0.992818, 0.671977, 7.70092e-07, 1, 0.96665, 0.723086, 7.70092e-07, 1, 0, 0, 0, 0)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_md2lf"]
+gradient = SubResource("Gradient_owhs6")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_0lwe0"]
+lifetime_randomness = 1.0
+emission_shape = 1
+emission_sphere_radius = 0.1
+angle_min = 30.0
+angle_max = 30.0
+initial_velocity_min = 8.0
+initial_velocity_max = 8.0
+color = Color(0.890826, 0.484263, 0.0879431, 1)
+color_ramp = SubResource("GradientTexture1D_md2lf")
+anim_speed_curve = SubResource("CurveTexture_uvn7e")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_e18ux"]
+cull_mode = 2
+depth_draw_mode = 2
+albedo_color = Color(0.879673, 0.515999, 0.121869, 1)
+billboard_mode = 3
+particles_anim_h_frames = 1
+particles_anim_v_frames = 1
+particles_anim_loop = false
+
+[sub_resource type="QuadMesh" id="QuadMesh_6ktes"]
+material = SubResource("StandardMaterial3D_e18ux")
+size = Vector2(0.1, 0.1)
+
+[node name="streetlight" type="StaticBody3D"]
+script = ExtResource("1_uvn7e")
+
+[node name="Light-curved" type="MeshInstance3D" parent="."]
+mesh = ExtResource("1_534ju")
+
+[node name="CollisionShape3D4" type="CollisionShape3D" parent="."]
+shape = SubResource("ConvexPolygonShape3D_eiqrs")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="."]
+shape = SubResource("ConvexPolygonShape3D_uvn7e")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="."]
+shape = SubResource("ConvexPolygonShape3D_owhs6")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("ConvexPolygonShape3D_md2lf")
+
+[node name="SpotLight3D" type="SpotLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, 0, 0.632328, -0.161519)
+spot_range = 1.34802
+spot_angle = 39.5362
+
+[node name="ExplosionArea" type="Area3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.15479)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="ExplosionArea"]
+shape = SubResource("SphereShape3D_534ju")
+
+[node name="ExplosionSound" type="AudioStreamPlayer3D" parent="."]
+stream = ExtResource("2_eiqrs")
+max_distance = 30.0
+bus = &"Music"
+
+[node name="Sparks" type="GPUParticles3D" parent="."]
+transform = Transform3D(1.91069e-15, 4.37114e-08, -1, -1, 1.31134e-07, 3.82137e-15, 1.31134e-07, 1, 4.37114e-08, 0, 0.655118, -0.145053)
+emitting = false
+amount = 1000
+one_shot = true
+speed_scale = 0.3
+process_material = SubResource("ParticleProcessMaterial_0lwe0")
+draw_pass_1 = SubResource("QuadMesh_6ktes")
+
+[node name="ExplosionTimer" type="Timer" parent="."]

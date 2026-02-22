@@ -1,0 +1,466 @@
+[gd_scene load_steps=9 format=3 uid="uid://d24qtc1d8vxha"]
+
+[ext_resource type="PackedScene" uid="uid://nvu2dotjupr7" path="res://DisastersAssets/uploads_files_3299346_sticks.fbx" id="1_2lrsw"]
+
+[sub_resource type="Curve" id="Curve_tsyrr"]
+_data = [Vector2(0.0376812, 0.15), 0.0, 0.0, 0, 0, Vector2(0.495652, 1), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 3
+
+[sub_resource type="CurveTexture" id="CurveTexture_11nif"]
+curve = SubResource("Curve_tsyrr")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_m2cr2"]
+emission_shape_scale = Vector3(1, 2, 5)
+emission_shape = 3
+emission_box_extents = Vector3(1, 1, 1)
+spread = 20.0
+initial_velocity_min = 15.0
+initial_velocity_max = 15.0
+gravity = Vector3(0, 0, 0)
+scale_curve = SubResource("CurveTexture_11nif")
+
+[sub_resource type="SphereMesh" id="SphereMesh_v7k5r"]
+custom_aabb = AABB(-500, 0, -500, 260, 0, 260)
+radius = 0.1
+height = 0.1
+radial_segments = 4
+rings = 2
+
+[sub_resource type="Animation" id="Animation_f5u8a"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("uploads_files_3299346_sticks:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(-0.0484157, 0, 0.0469871)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("uploads_files_3299346_sticks2:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(-0.0484157, 0, 1.04699)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("uploads_files_3299346_sticks3:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(-0.0484157, 0, -1.95301)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("uploads_files_3299346_sticks4:position")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(-0.0484157, 0, 4.04699)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("uploads_files_3299346_sticks:rotation")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, 0, 0)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("uploads_files_3299346_sticks2:rotation")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, 0, -0.523599)]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("uploads_files_3299346_sticks3:rotation")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, 0, 0)]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("uploads_files_3299346_sticks4:rotation")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, 0, 0)]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("uploads_files_3299346_sticks5:position")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(-4.02134, 0.980106, 0.0469871)]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("uploads_files_3299346_sticks6:position")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(-1.03806, 2.48211, 1.04699)]
+}
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("uploads_files_3299346_sticks7:position")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(-1.71163, 2.14298, -1.95301)]
+}
+tracks/11/type = "value"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath("uploads_files_3299346_sticks8:position")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(-4.02134, 0.980106, 4.04699)]
+}
+tracks/12/type = "value"
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/path = NodePath("uploads_files_3299346_sticks5:rotation")
+tracks/12/interp = 1
+tracks/12/loop_wrap = true
+tracks/12/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(-0.602852, -1.08649, 0.159705)]
+}
+tracks/13/type = "value"
+tracks/13/imported = false
+tracks/13/enabled = true
+tracks/13/path = NodePath("uploads_files_3299346_sticks6:rotation")
+tracks/13/interp = 1
+tracks/13/loop_wrap = true
+tracks/13/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, 0, -0.057177)]
+}
+tracks/14/type = "value"
+tracks/14/imported = false
+tracks/14/enabled = true
+tracks/14/path = NodePath("uploads_files_3299346_sticks7:rotation")
+tracks/14/interp = 1
+tracks/14/loop_wrap = true
+tracks/14/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0.282355, -1.30123, 0.679145)]
+}
+tracks/15/type = "value"
+tracks/15/imported = false
+tracks/15/enabled = true
+tracks/15/path = NodePath("uploads_files_3299346_sticks8:rotation")
+tracks/15/interp = 1
+tracks/15/loop_wrap = true
+tracks/15/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(-0.423448, -0.898147, 1.25447)]
+}
+
+[sub_resource type="Animation" id="Animation_p08du"]
+resource_name = "flyingtwigs"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("uploads_files_3299346_sticks:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(-4.17959, 0, 0.0469871), Vector3(37.1733, 2.27679, 0.0469871)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("uploads_files_3299346_sticks2:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(-0.839535, 0, 1.04699), Vector3(34.2808, 0.606765, 1.04699)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("uploads_files_3299346_sticks3:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(-1.59366, 0, -1.95301), Vector3(34.9339, 0.983827, -1.95301)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("uploads_files_3299346_sticks4:position")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(-4.17959, 0, 4.04699), Vector3(37.1733, 2.27679, 4.04699)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("uploads_files_3299346_sticks:rotation")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(-0.986775, -0.801593, -0.229797), Vector3(0.55202, 1.10356, -2.95063)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("uploads_files_3299346_sticks2:rotation")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(0, 0, -0.523599), Vector3(0, 0, -3.14159)]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("uploads_files_3299346_sticks3:rotation")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(-0.168225, -1.30837, 0.557371), Vector3(-0.337431, 1.29631, -2.44632)]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("uploads_files_3299346_sticks4:rotation")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(-0.758298, -0.672282, 0.858256), Vector3(0.378455, 0.91311, -1.8488)]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("uploads_files_3299346_sticks5:position")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(-4.02134, 0.980106, 0.0469871), Vector3(37.5264, 1.34887, 0.0469871)]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("uploads_files_3299346_sticks6:position")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(-1.03806, 2.48211, 1.04699), Vector3(35.6938, -1.44354, 1.04699)]
+}
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("uploads_files_3299346_sticks7:position")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(-1.71163, 2.14298, -1.95301), Vector3(36.1075, -0.813066, -1.95301)]
+}
+tracks/11/type = "value"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath("uploads_files_3299346_sticks8:position")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(-4.02134, 0.980106, 4.04699), Vector3(37.5264, 1.34887, 4.04699)]
+}
+tracks/12/type = "value"
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/path = NodePath("uploads_files_3299346_sticks5:rotation")
+tracks/12/interp = 1
+tracks/12/loop_wrap = true
+tracks/12/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(-0.602852, -1.08649, 0.159705), Vector3(0.126875, 1.17382, -2.74499)]
+}
+tracks/13/type = "value"
+tracks/13/imported = false
+tracks/13/enabled = true
+tracks/13/path = NodePath("uploads_files_3299346_sticks6:rotation")
+tracks/13/interp = 1
+tracks/13/loop_wrap = true
+tracks/13/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(0, 0, -0.057177), Vector3(0, 0, -2.67517)]
+}
+tracks/14/type = "value"
+tracks/14/imported = false
+tracks/14/enabled = true
+tracks/14/path = NodePath("uploads_files_3299346_sticks7:rotation")
+tracks/14/interp = 1
+tracks/14/loop_wrap = true
+tracks/14/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(0.282355, -1.30123, 0.679145), Vector3(-0.781226, 1.20231, -2.2738)]
+}
+tracks/15/type = "value"
+tracks/15/imported = false
+tracks/15/enabled = true
+tracks/15/path = NodePath("uploads_files_3299346_sticks8:rotation")
+tracks/15/interp = 1
+tracks/15/loop_wrap = true
+tracks/15/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(-0.423448, -0.898147, 1.25447), Vector3(-0.000689592, 0.966685, -1.57032)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_4wk8o"]
+_data = {
+&"RESET": SubResource("Animation_f5u8a"),
+&"flyingtwigs": SubResource("Animation_p08du")
+}
+
+[node name="FlyingDebris" type="Node3D"]
+
+[node name="GPUParticles3D" type="GPUParticles3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0)
+amount = 1000
+lifetime = 5.0
+speed_scale = 2.0
+visibility_aabb = AABB(-50, -50, -50, 100, 100, 100)
+process_material = SubResource("ParticleProcessMaterial_m2cr2")
+draw_pass_1 = SubResource("SphereMesh_v7k5r")
+
+[node name="Debris" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.02076, 1.55159, 0)
+
+[node name="uploads_files_3299346_sticks" parent="Debris" instance=ExtResource("1_2lrsw")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0484157, 0, 0.0469871)
+
+[node name="uploads_files_3299346_sticks2" parent="Debris" instance=ExtResource("1_2lrsw")]
+transform = Transform3D(0.866025, 0.5, 0, -0.5, 0.866025, 0, 0, 0, 1, -0.0484157, 0, 1.04699)
+
+[node name="uploads_files_3299346_sticks3" parent="Debris" instance=ExtResource("1_2lrsw")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0484157, 0, -1.95301)
+
+[node name="uploads_files_3299346_sticks4" parent="Debris" instance=ExtResource("1_2lrsw")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0484157, 0, 4.04699)
+
+[node name="uploads_files_3299346_sticks5" parent="Debris" instance=ExtResource("1_2lrsw")]
+transform = Transform3D(0.539467, 0.421361, -0.728993, 0.130994, 0.81324, 0.566994, 0.831754, -0.401368, 0.38352, -4.02134, 0.980106, 0.0469871)
+
+[node name="uploads_files_3299346_sticks6" parent="Debris" instance=ExtResource("1_2lrsw")]
+transform = Transform3D(0.998366, 0.0571459, 0, -0.0571459, 0.998366, 0, 0, 0, 1, -1.03806, 2.48211, 1.04699)
+
+[node name="uploads_files_3299346_sticks7" parent="Debris" instance=ExtResource("1_2lrsw")]
+transform = Transform3D(0.0385335, -0.376245, -0.925718, 0.603255, 0.747298, -0.278618, 0.796617, -0.547708, 0.255768, -1.71163, 2.14298, -1.95301)
+
+[node name="uploads_files_3299346_sticks8" parent="Debris" instance=ExtResource("1_2lrsw")]
+transform = Transform3D(0.499274, -0.492167, -0.71309, 0.866444, 0.283602, 0.410906, -5.06639e-07, -0.823008, 0.56803, -4.02134, 0.980106, 4.04699)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Debris"]
+libraries = {
+&"": SubResource("AnimationLibrary_4wk8o")
+}

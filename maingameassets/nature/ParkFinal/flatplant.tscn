@@ -1,0 +1,16 @@
+[gd_scene load_steps=3 format=3 uid="uid://7r80uwivw3bn"]
+
+[ext_resource type="PackedScene" uid="uid://c7vjq000ovbv8" path="res://maingameassets/nature/environment/Plant_7_Big.gltf" id="1_a5wsf"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_6tlb3"]
+size = Vector3(1, 0.118683, 1)
+
+[node name="flatplant" type="StaticBody3D"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.101334, -0.144638)
+shape = SubResource("BoxShape3D_6tlb3")
+
+[node name="Plant_7_Big2" parent="." instance=ExtResource("1_a5wsf")]
+
+[editable path="Plant_7_Big2"]

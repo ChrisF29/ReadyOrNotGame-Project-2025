@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://u06t0t18kjky"]
+
+[ext_resource type="ArrayMesh" uid="uid://d4i7yjdyl4st5" path="res://maingameassets/roads/bridge-pillar.obj" id="1_i3w8o"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_iosq1"]
+points = PackedVector3Array(-0.05, 0, -0.05, -0.05, 0, 0.0499902, -0.05, 0.0399863, -0.05, 0.0499902, 0, -0.05, 0.0499902, 0, 0.0499902, -0.05, 0.0399863, 0.0499902, 0.0499902, 0.0399863, -0.05, -0.0375098, 0.5, -0.0375098, 0.0499902, 0.0399863, 0.0499902, -0.0375098, 0.5, 0.0375, 0.0375, 0.5, -0.0375098, 0.0375, 0.5, 0.0375)
+
+[node name="bridgepillar" type="StaticBody3D"]
+
+[node name="Bridge-pillar" type="MeshInstance3D" parent="."]
+mesh = ExtResource("1_i3w8o")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("ConvexPolygonShape3D_iosq1")

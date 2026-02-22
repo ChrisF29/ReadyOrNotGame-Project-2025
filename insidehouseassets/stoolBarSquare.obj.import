@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://dl1rhpth4kor5"
+path="res://.godot/imported/stoolBarSquare.obj-f5c74fab76d2d881c32fc5fe42a83ec9.mesh"
+
+[deps]
+
+files=["res://.godot/imported/stoolBarSquare.obj-f5c74fab76d2d881c32fc5fe42a83ec9.mesh"]
+
+source_file="res://insidehouseassets/stoolBarSquare.obj"
+dest_files=["res://.godot/imported/stoolBarSquare.obj-f5c74fab76d2d881c32fc5fe42a83ec9.mesh", "res://.godot/imported/stoolBarSquare.obj-f5c74fab76d2d881c32fc5fe42a83ec9.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

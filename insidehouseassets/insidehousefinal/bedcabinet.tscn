@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://x26yn1quw7wo"]
+
+[ext_resource type="ArrayMesh" uid="uid://c2qss352p6ngy" path="res://insidehouseassets/cabinetBedDrawerTable.obj" id="1_vklgx"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_6ipch"]
+points = PackedVector3Array(0.00997397, 0.2632, 0.204979, 0.00997397, 0.243182, 0.204979, 0.00997397, 0.2632, -0.0100028, -0.256, 0.2632, 0.204979, 0.00997397, 0.243182, -0.0100028, -2.44677e-05, 0, 0.204979, -0.106779, 0.20178, -0.0123, -0.256, 0.2632, -0.0100028, -0.256, 0.243182, 0.204979, -2.44677e-05, 0, -5.61774e-06, -0.106779, 0.185394, -0.0123, -0.246002, 0, 0.204979, -0.139247, 0.20178, -0.0123, -0.256, 0.243182, -0.0100028, -0.246002, 0, -5.61774e-06, -0.139247, 0.185394, -0.0123)
+
+[node name="bedcabinet" type="StaticBody3D"]
+
+[node name="CabinetBedDrawerTable" type="MeshInstance3D" parent="."]
+mesh = ExtResource("1_vklgx")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("ConvexPolygonShape3D_6ipch")

@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://cicg2bre46sdk"]
+
+[ext_resource type="ArrayMesh" uid="uid://0agb08evpnv5" path="res://maingameassets/roads/road-roundabout.obj" id="1_ul136"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_tdxqj"]
+points = PackedVector3Array(-0.500098, 0, -1.5, -1.5, 0, -0.500098, -0.500098, 0.02, -1.5, 0.499804, 0, -1.5, -1.5, 0, 0.499804, -1.5, 0.02, -0.500098, 0.499804, 0.02, -1.5, 1.5, 0, -0.500098, -1.5, 0.02, 0.499804, -0.500098, 0, 1.5, 1.5, 0.02, -0.500098, 1.5, 0, 0.499804, -0.500098, 0.02, 1.5, 0.499804, 0, 1.5, 1.5, 0.02, 0.499804, 0.499804, 0.02, 1.5)
+
+[node name="roundabout" type="StaticBody3D"]
+
+[node name="Road-roundabout" type="MeshInstance3D" parent="."]
+mesh = ExtResource("1_ul136")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("ConvexPolygonShape3D_tdxqj")

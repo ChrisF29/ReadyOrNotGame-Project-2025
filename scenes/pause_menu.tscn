@@ -1,0 +1,191 @@
+[gd_scene load_steps=15 format=3 uid="uid://cn4h8iodl0h8q"]
+
+[ext_resource type="Script" uid="uid://evrh28dwwmwi" path="res://scripts/pause_menu.gd" id="1_n87rw"]
+[ext_resource type="FontFile" uid="uid://cheydrsvrtdyj" path="res://mainmenuassets/fonts/BREAK IT.ttf" id="2_1s2dm"]
+[ext_resource type="Texture2D" uid="uid://dmh2urrgb24ww" path="res://mainmenuassets/ui/button_rectangle_gradient.png" id="2_v4r4p"]
+[ext_resource type="Texture2D" uid="uid://cokk63385qa4d" path="res://mainmenuassets/ui/button_rectangle_flat.png" id="3_1s2dm"]
+[ext_resource type="FontFile" uid="uid://krxmisti5sd8" path="res://mainmenuassets/fonts/Destruction Manual.otf" id="3_88e76"]
+[ext_resource type="Texture2D" uid="uid://b5b1nmctxs7s1" path="res://mainmenuassets/ui/button_rectangle_gloss.png" id="4_88e76"]
+[ext_resource type="Script" uid="uid://qmgaonrqr6jr" path="res://scripts/audio_control.gd" id="5_knqa7"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_cmnsq"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ofnjo"]
+texture = ExtResource("2_v4r4p")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_1rgno"]
+texture = ExtResource("3_1s2dm")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_4hnlu"]
+texture = ExtResource("4_88e76")
+
+[sub_resource type="StyleBoxLine" id="StyleBoxLine_3o3g3"]
+color = Color(1, 1, 1, 1)
+grow_begin = -5.0
+grow_end = -5.0
+thickness = 5
+
+[sub_resource type="StyleBoxLine" id="StyleBoxLine_h5b1d"]
+color = Color(0.76385, 0.589641, 0.119458, 1)
+grow_begin = -5.0
+grow_end = -5.0
+thickness = 6
+
+[sub_resource type="StyleBoxLine" id="StyleBoxLine_avs0h"]
+color = Color(0.76385, 0.589641, 0.119458, 1)
+grow_begin = -5.0
+grow_end = -5.0
+thickness = 6
+
+[node name="PauseMenu" type="Control"]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_n87rw")
+
+[node name="Panel" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.494
+anchor_right = 0.556
+anchor_bottom = 0.593
+offset_left = -512.0
+offset_top = -256.112
+offset_right = 447.488
+offset_bottom = 191.736
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Panel"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -192.0
+offset_top = -128.0
+offset_right = 192.0
+offset_bottom = 128.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ResumeButton" type="Button" parent="Panel/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_fonts/font = ExtResource("2_1s2dm")
+theme_override_font_sizes/font_size = 40
+text = "Resume"
+
+[node name="Options" type="Button" parent="Panel/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_fonts/font = ExtResource("2_1s2dm")
+theme_override_font_sizes/font_size = 40
+text = "Options
+"
+
+[node name="MainMenuButton" type="Button" parent="Panel/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_fonts/font = ExtResource("2_1s2dm")
+theme_override_font_sizes/font_size = 40
+text = "Main Menu"
+
+[node name="Options" type="Panel" parent="Panel"]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -256.0
+offset_top = -204.0
+offset_right = 256.0
+offset_bottom = 180.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="OptionsLabel" type="Label" parent="Panel/Options"]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 64.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("2_1s2dm")
+theme_override_font_sizes/font_size = 40
+text = "Options"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MusicLabel" type="Label" parent="Panel/Options"]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 0.167
+anchor_right = 1.0
+anchor_bottom = 0.333
+offset_top = -0.128006
+offset_bottom = 0.127998
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("3_88e76")
+theme_override_font_sizes/font_size = 30
+text = "Music"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Back" type="Button" parent="Panel/Options"]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -64.0
+offset_top = -72.0
+offset_right = 64.0
+offset_bottom = -16.0
+grow_horizontal = 2
+grow_vertical = 0
+size_flags_vertical = 3
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 20
+theme_override_styles/focus = SubResource("StyleBoxEmpty_cmnsq")
+theme_override_styles/hover = SubResource("StyleBoxTexture_ofnjo")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_1rgno")
+theme_override_styles/normal = SubResource("StyleBoxTexture_4hnlu")
+text = "Back"
+
+[node name="MusicControl" type="HSlider" parent="Panel/Options"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.312
+anchor_right = 0.5
+anchor_bottom = 0.312
+offset_left = -192.0
+offset_top = 8.192
+offset_right = 192.0
+offset_bottom = 40.192
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/slider = SubResource("StyleBoxLine_3o3g3")
+theme_override_styles/grabber_area = SubResource("StyleBoxLine_h5b1d")
+theme_override_styles/grabber_area_highlight = SubResource("StyleBoxLine_avs0h")
+max_value = 1.0
+step = 0.05
+value = 0.5
+script = ExtResource("5_knqa7")
+audio_bus_name = "Music"
+
+[connection signal="pressed" from="Panel/VBoxContainer/Options" to="." method="_on_options_pressed"]
+[connection signal="pressed" from="Panel/Options/Back" to="." method="_on_back_pressed"]
+[connection signal="value_changed" from="Panel/Options/MusicControl" to="Panel/Options/MusicControl" method="_on_value_changed"]

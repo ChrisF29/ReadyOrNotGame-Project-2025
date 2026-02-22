@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://bcylkq817cb3k"]
+
+[ext_resource type="ArrayMesh" uid="uid://burxtx33ghovr" path="res://insidehouseassets/kitchenCabinetUpperDouble.obj" id="1_3wvn2"]
+
+[node name="kitchencabinetupper" type="StaticBody3D"]
+
+[node name="KitchenCabinetUpperDouble" type="MeshInstance3D" parent="."]
+mesh = ExtResource("1_3wvn2")

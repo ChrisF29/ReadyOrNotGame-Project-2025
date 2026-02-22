@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://b7ljynhs3nbkx"]
+
+[ext_resource type="ArrayMesh" uid="uid://b4xpxovgbq2gb" path="res://maingameassets/roads/road-intersection-path.obj" id="1_suvks"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_oj6je"]
+points = PackedVector3Array(-0.5, 0, -0.5, -0.5, 0, 0.5, -0.5, 0.02, -0.5, 0.5, 0, -0.5, -0.5, 0.02, 0.5, 0.5, 0, 0.5, 0.5, 0.02, -0.5, 0.5, 0.02, 0.5)
+
+[node name="t-roadpedxing" type="StaticBody3D"]
+
+[node name="Road-intersection-path" type="MeshInstance3D" parent="."]
+mesh = ExtResource("1_suvks")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("ConvexPolygonShape3D_oj6je")

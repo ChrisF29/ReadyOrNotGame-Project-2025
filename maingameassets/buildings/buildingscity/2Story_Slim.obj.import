@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://dygskb1i2egh0"
+path="res://.godot/imported/2Story_Slim.obj-1ba32e2a0186141e4b56b278de4892fc.mesh"
+
+[deps]
+
+files=["res://.godot/imported/2Story_Slim.obj-1ba32e2a0186141e4b56b278de4892fc.mesh"]
+
+source_file="res://maingameassets/buildings/buildingscity/2Story_Slim.obj"
+dest_files=["res://.godot/imported/2Story_Slim.obj-1ba32e2a0186141e4b56b278de4892fc.mesh", "res://.godot/imported/2Story_Slim.obj-1ba32e2a0186141e4b56b278de4892fc.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

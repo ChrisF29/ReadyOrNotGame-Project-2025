@@ -1,0 +1,38 @@
+[remap]
+
+importer="texture"
+type="CompressedTexture2D"
+uid="uid://cro6rg1qi876f"
+path.s3tc="res://.godot/imported/low_poly_kids_playground_0.png-0c8880211bebd98ee616dc9fa0af1103.s3tc.ctex"
+metadata={
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
+}
+generator_parameters={
+"md5": "bc67c5aed34d3538e32a374ff90fc787"
+}
+
+[deps]
+
+source_file="res://MOAscene/MOAassets/Misc/low_poly_kids_playground_0.png"
+dest_files=["res://.godot/imported/low_poly_kids_playground_0.png-0c8880211bebd98ee616dc9fa0af1103.s3tc.ctex"]
+
+[params]
+
+compress/mode=2
+compress/high_quality=false
+compress/lossy_quality=0.7
+compress/hdr_compression=1
+compress/normal_map=0
+compress/channel_pack=0
+mipmaps/generate=true
+mipmaps/limit=-1
+roughness/mode=0
+roughness/src_normal=""
+process/fix_alpha_border=true
+process/premult_alpha=false
+process/normal_map_invert_y=false
+process/hdr_as_srgb=false
+process/hdr_clamp_exposure=false
+process/size_limit=0
+detect_3d/compress_to=0

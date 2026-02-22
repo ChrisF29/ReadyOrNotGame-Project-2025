@@ -1,0 +1,9 @@
+[gd_resource type="Sky" load_steps=3 format=3 uid="uid://dey08ibdkuum7"]
+
+[ext_resource type="Texture2D" uid="uid://dr0thybsjumpb" path="res://resources/kloofendal_48d_partly_cloudy_puresky_4k.exr" id="1_eatgl"]
+
+[sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_eatgl"]
+panorama = ExtResource("1_eatgl")
+
+[resource]
+sky_material = SubResource("PanoramaSkyMaterial_eatgl")

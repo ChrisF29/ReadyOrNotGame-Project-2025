@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://cqwh5gqn1lltr"
+path="res://.godot/imported/2Story_RoundRoof.obj-23e39a266a93076ace2f752da6192a1f.mesh"
+
+[deps]
+
+files=["res://.godot/imported/2Story_RoundRoof.obj-23e39a266a93076ace2f752da6192a1f.mesh"]
+
+source_file="res://maingameassets/buildings/buildingscity/2Story_RoundRoof.obj"
+dest_files=["res://.godot/imported/2Story_RoundRoof.obj-23e39a266a93076ace2f752da6192a1f.mesh", "res://.godot/imported/2Story_RoundRoof.obj-23e39a266a93076ace2f752da6192a1f.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

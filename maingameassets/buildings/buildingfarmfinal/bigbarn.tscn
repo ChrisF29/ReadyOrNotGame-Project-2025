@@ -1,0 +1,45 @@
+[gd_scene load_steps=6 format=3 uid="uid://c1320vppn71c8"]
+
+[ext_resource type="ArrayMesh" uid="uid://cssqirhbou7e6" path="res://maingameassets/buildings/buildingfarm/BigBarn.obj" id="1_sx6uj"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_hujle"]
+size = Vector3(7.14063, 0.309937, 8.00233)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_6jr8q"]
+size = Vector3(2.5575, 3.50563, 0.437875)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_yl43d"]
+size = Vector3(8.02045, 3.53553, 0.258858)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_rcwgb"]
+size = Vector3(7.11376, 3.53553, 1.10489)
+
+[node name="bigbarn" type="StaticBody3D"]
+
+[node name="BigBarn" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.152078, 1.19209e-07, -2.63614)
+mesh = ExtResource("1_sx6uj")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.144531, 0.12462, -2.71261)
+shape = SubResource("BoxShape3D_hujle")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.14703, 1.77177, 1.10294)
+shape = SubResource("BoxShape3D_6jr8q")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.44963, 1.77177, 1.12581)
+shape = SubResource("BoxShape3D_6jr8q")
+
+[node name="CollisionShape3D4" type="CollisionShape3D" parent="."]
+transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, -3.54202, 1.75682, -2.71324)
+shape = SubResource("BoxShape3D_yl43d")
+
+[node name="CollisionShape3D5" type="CollisionShape3D" parent="."]
+transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 3.25858, 1.75682, -2.71324)
+shape = SubResource("BoxShape3D_yl43d")
+
+[node name="CollisionShape3D6" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.144755, 1.75682, -6.17893)
+shape = SubResource("BoxShape3D_rcwgb")

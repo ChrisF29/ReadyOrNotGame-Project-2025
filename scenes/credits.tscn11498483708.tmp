@@ -1,0 +1,113 @@
+[gd_scene load_steps=12 format=3 uid="uid://dv87y0eulp0s4"]
+
+[ext_resource type="Texture2D" uid="uid://chf2o1cgxpbp7" path="res://mainmenuassets/bg/ChatGPT Image May 22, 2025, 06_01_10 PM.png" id="1_8gwij"]
+[ext_resource type="Script" uid="uid://d0m6um22c8ovk" path="res://scripts/Credits.gd" id="1_mah5v"]
+[ext_resource type="FontFile" uid="uid://krxmisti5sd8" path="res://mainmenuassets/fonts/Destruction Manual.otf" id="2_mah5v"]
+[ext_resource type="Texture2D" uid="uid://dmh2urrgb24ww" path="res://mainmenuassets/ui/button_rectangle_gradient.png" id="3_kyhnv"]
+[ext_resource type="Texture2D" uid="uid://cokk63385qa4d" path="res://mainmenuassets/ui/button_rectangle_flat.png" id="4_ooihk"]
+[ext_resource type="Texture2D" uid="uid://b5b1nmctxs7s1" path="res://mainmenuassets/ui/button_rectangle_gloss.png" id="5_ih6pn"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_7lgdl"]
+texture = ExtResource("1_8gwij")
+modulate_color = Color(0.572988, 0.572988, 0.572988, 1)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_c6kru"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_qbfqv"]
+texture = ExtResource("3_kyhnv")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_x5q3x"]
+texture = ExtResource("4_ooihk")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_nmdnh"]
+texture = ExtResource("5_ih6pn")
+
+[node name="Credits" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_mah5v")
+
+[node name="CreditsBG" type="Panel" parent="."]
+modulate = Color(0.336608, 0.336608, 0.336608, 1)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_7lgdl")
+
+[node name="ScrollContainer" type="ScrollContainer" parent="CreditsBG"]
+layout_mode = 0
+offset_left = 192.0
+offset_top = 64.0
+offset_right = 960.0
+offset_bottom = 584.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CreditsBG/ScrollContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="Label" type="Label" parent="CreditsBG/ScrollContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 6
+theme_override_font_sizes/font_size = 30
+text = "Game by: Your Name"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label2" type="Label" parent="CreditsBG/ScrollContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 6
+theme_override_font_sizes/font_size = 30
+text = "Music by: Composer"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label3" type="Label" parent="CreditsBG/ScrollContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 6
+theme_override_font_sizes/font_size = 30
+text = "Thanks for playing!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label4" type="Label" parent="CreditsBG/ScrollContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 6
+theme_override_font_sizes/font_size = 30
+text = "Thanks for playing!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label5" type="Label" parent="CreditsBG/ScrollContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 6
+theme_override_font_sizes/font_size = 30
+text = "Thanks for playing!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BackButton" type="Button" parent="."]
+offset_left = 16.0
+offset_top = 16.0
+offset_right = 136.0
+offset_bottom = 64.0
+size_flags_vertical = 3
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_mah5v")
+theme_override_font_sizes/font_size = 20
+theme_override_styles/focus = SubResource("StyleBoxEmpty_c6kru")
+theme_override_styles/hover = SubResource("StyleBoxTexture_qbfqv")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_x5q3x")
+theme_override_styles/normal = SubResource("StyleBoxTexture_nmdnh")
+text = "Back
+"

@@ -1,0 +1,225 @@
+[gd_scene load_steps=18 format=3 uid="uid://p2adp0vj4xx0"]
+
+[ext_resource type="Script" uid="uid://3m6kvgk6xmd0" path="res://scripts/taaldiff.gd" id="1_1lg74"]
+[ext_resource type="Texture2D" uid="uid://chf2o1cgxpbp7" path="res://mainmenuassets/bg/ChatGPT Image May 22, 2025, 06_01_10 PM.png" id="2_hoynp"]
+[ext_resource type="FontFile" uid="uid://cheydrsvrtdyj" path="res://mainmenuassets/fonts/BREAK IT.ttf" id="3_cgwod"]
+[ext_resource type="Texture2D" uid="uid://dmh2urrgb24ww" path="res://mainmenuassets/ui/button_rectangle_gradient.png" id="4_eqite"]
+[ext_resource type="Texture2D" uid="uid://cokk63385qa4d" path="res://mainmenuassets/ui/button_rectangle_flat.png" id="5_8nkml"]
+[ext_resource type="Texture2D" uid="uid://b5b1nmctxs7s1" path="res://mainmenuassets/ui/button_rectangle_gloss.png" id="6_jggcp"]
+[ext_resource type="FontFile" uid="uid://krxmisti5sd8" path="res://mainmenuassets/fonts/Destruction Manual.otf" id="7_8ga6c"]
+[ext_resource type="Texture2D" uid="uid://f1lg283jmuqp" path="res://mainmenuassets/ui/input_outline_rectangle.png" id="8_hoynp"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_wtroy"]
+texture = ExtResource("2_hoynp")
+modulate_color = Color(0.572988, 0.572988, 0.572988, 1)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_oq3qb"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_bs4eo"]
+texture = ExtResource("4_eqite")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_k1gh7"]
+texture = ExtResource("5_8nkml")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_jej1g"]
+texture = ExtResource("6_jggcp")
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_t1drk"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_vxngi"]
+texture = ExtResource("4_eqite")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_j7rkn"]
+texture = ExtResource("5_8nkml")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_tqutq"]
+texture = ExtResource("6_jggcp")
+
+[node name="taaldiff" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_1lg74")
+
+[node name="DifficultyBG" type="Panel" parent="."]
+modulate = Color(0.336608, 0.336608, 0.336608, 1)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_wtroy")
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 0
+offset_left = 376.0
+offset_top = 24.0
+offset_right = 776.0
+offset_bottom = 152.0
+theme_override_fonts/font = ExtResource("3_cgwod")
+theme_override_font_sizes/font_size = 50
+text = "taal
+Difficulty selection"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="EasyDiff" type="Button" parent="."]
+layout_mode = 0
+offset_left = 128.0
+offset_top = 232.0
+offset_right = 384.0
+offset_bottom = 296.0
+size_flags_vertical = 3
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_cgwod")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/focus = SubResource("StyleBoxEmpty_oq3qb")
+theme_override_styles/hover = SubResource("StyleBoxTexture_bs4eo")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_k1gh7")
+theme_override_styles/normal = SubResource("StyleBoxTexture_jej1g")
+text = "Easy"
+
+[node name="NormalDiff" type="Button" parent="."]
+layout_mode = 0
+offset_left = 448.0
+offset_top = 232.0
+offset_right = 704.0
+offset_bottom = 296.0
+size_flags_vertical = 3
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_cgwod")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/focus = SubResource("StyleBoxEmpty_oq3qb")
+theme_override_styles/hover = SubResource("StyleBoxTexture_bs4eo")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_k1gh7")
+theme_override_styles/normal = SubResource("StyleBoxTexture_jej1g")
+text = "Normal"
+
+[node name="HardDiff" type="Button" parent="."]
+layout_mode = 0
+offset_left = 768.0
+offset_top = 232.0
+offset_right = 1024.0
+offset_bottom = 296.0
+size_flags_vertical = 3
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_cgwod")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/focus = SubResource("StyleBoxEmpty_oq3qb")
+theme_override_styles/hover = SubResource("StyleBoxTexture_bs4eo")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_k1gh7")
+theme_override_styles/normal = SubResource("StyleBoxTexture_jej1g")
+text = "hard"
+
+[node name="BackButton" type="Button" parent="."]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 16.0
+offset_right = 136.0
+offset_bottom = 64.0
+size_flags_vertical = 3
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("7_8ga6c")
+theme_override_font_sizes/font_size = 20
+theme_override_styles/focus = SubResource("StyleBoxEmpty_t1drk")
+theme_override_styles/hover = SubResource("StyleBoxTexture_vxngi")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_j7rkn")
+theme_override_styles/normal = SubResource("StyleBoxTexture_tqutq")
+text = "Back
+"
+
+[node name="EasyDiffInfo" type="Label" parent="."]
+z_index = 1
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.111
+anchor_top = 0.593
+anchor_right = 0.333
+anchor_bottom = 0.79
+offset_left = 0.127998
+offset_top = -56.264
+offset_right = 0.384003
+offset_bottom = -6.92001
+theme_override_colors/font_color = Color(0, 0.34902, 0, 1)
+theme_override_fonts/font = ExtResource("7_8ga6c")
+theme_override_font_sizes/font_size = 30
+text = "- Less damage taken
+- more items spawn
+- less debris spawns
+- longer looting phase
+- shorter survival phase"
+vertical_alignment = 1
+
+[node name="NormalDiffInfo" type="Label" parent="."]
+z_index = 1
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.389
+anchor_top = 0.593
+anchor_right = 0.611
+anchor_bottom = 0.654
+offset_left = -0.127991
+offset_top = -56.264
+offset_right = 0.127991
+offset_bottom = -26.792
+theme_override_colors/font_color = Color(0.532263, 0.344732, 0, 1)
+theme_override_fonts/font = ExtResource("7_8ga6c")
+theme_override_font_sizes/font_size = 30
+text = "- Normal damage taken
+- normal difficulty"
+vertical_alignment = 1
+
+[node name="HardDiffInfo" type="Label" parent="."]
+z_index = 1
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.667
+anchor_top = 0.593
+anchor_right = 0.889
+anchor_bottom = 0.79
+offset_left = -0.384033
+offset_top = -56.264
+offset_right = -0.128052
+offset_bottom = -6.92001
+theme_override_colors/font_color = Color(0.694118, 0.0705882, 0, 1)
+theme_override_fonts/font = ExtResource("7_8ga6c")
+theme_override_font_sizes/font_size = 30
+text = "- More damage taken
+- less items spawn
+- more debris spawns
+- shorter looting phase
+- longer survival phase"
+vertical_alignment = 1
+
+[node name="InputOutlineRectangle" type="Sprite2D" parent="."]
+position = Vector2(256, 418)
+scale = Vector2(0.75, 1.78125)
+texture = ExtResource("8_hoynp")
+
+[node name="InputOutlineRectangle3" type="Sprite2D" parent="."]
+position = Vector2(896, 416)
+scale = Vector2(0.75, 1.78125)
+texture = ExtResource("8_hoynp")
+
+[node name="InputOutlineRectangle2" type="Sprite2D" parent="."]
+position = Vector2(576, 363)
+scale = Vector2(0.75, 0.953125)
+texture = ExtResource("8_hoynp")
+
+[connection signal="pressed" from="BackButton" to="." method="_on_back_button_pressed"]

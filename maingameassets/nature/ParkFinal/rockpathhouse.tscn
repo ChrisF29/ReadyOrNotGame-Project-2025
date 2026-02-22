@@ -1,0 +1,16 @@
+[gd_scene load_steps=3 format=3 uid="uid://ct7uilied3fvh"]
+
+[ext_resource type="PackedScene" uid="uid://sv3l0erl4dxt" path="res://maingameassets/nature/environment/RockPath_Square_Thin.gltf" id="1_21v71"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_da2lh"]
+size = Vector3(1.45215, 0.187012, 1.95801)
+
+[node name="rockpathhouse" type="StaticBody3D"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0510362, 0)
+shape = SubResource("BoxShape3D_da2lh")
+
+[node name="RockPath_Square_Thin2" parent="." instance=ExtResource("1_21v71")]
+
+[editable path="RockPath_Square_Thin2"]

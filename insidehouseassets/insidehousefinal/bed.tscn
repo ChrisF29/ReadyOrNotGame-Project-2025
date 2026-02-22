@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://b115ds2liucu"]
+
+[ext_resource type="ArrayMesh" uid="uid://baju85vm0x80u" path="res://insidehouseassets/bedSingle.obj" id="1_8aikb"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_8aikb"]
+points = PackedVector3Array(-0.385056, 0.22997, 0.821505, -0.385056, 0.149985, 0.821505, -0.385056, 0.22997, 0.699271, -0.388018, 0.375, 1.125, -0.385056, 0.149985, 0.699271, -0.388018, 0.0499951, 1.125, -0.388018, 0.124988, 0, -0.388018, 0.375, 1.0249, -0.953038, 0.375, 1.125, -0.388018, 0.0499951, 0, -0.408028, 3.31177e-14, 1.125, -0.395005, 0.224978, 0.00991092, -0.953038, 0.124988, 0, -0.953038, 0.375, 1.0249, -0.413002, 0.249976, 0.0248874, -0.953038, 0.0499951, 1.125, -0.956, 0.22997, 0.821505, -0.408028, 3.31177e-14, 0, -0.933028, 3.31177e-14, 1.125, -0.946051, 0.224978, 0.00991092, -0.953038, 0.0499951, 0, -0.956, 0.22997, 0.699271, -0.928054, 0.249976, 0.0248874, -0.956, 0.149985, 0.821505, -0.933028, 3.31177e-14, 0, -0.956, 0.149985, 0.699271)
+
+[node name="bed" type="StaticBody3D"]
+
+[node name="BedSingle" type="MeshInstance3D" parent="."]
+mesh = ExtResource("1_8aikb")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("ConvexPolygonShape3D_8aikb")

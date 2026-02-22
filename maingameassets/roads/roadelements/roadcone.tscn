@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://dbrxjpp5rby4g"]
+
+[ext_resource type="ArrayMesh" uid="uid://c2nxtsqq3o122" path="res://maingameassets/roads/construction-cone.obj" id="1_vx3xn"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_dd5a4"]
+points = PackedVector3Array(-0.0375, 0, -0.027501, -0.0375, 0, 0.0274936, -0.0375, 0.0187482, -0.027501, -0.027501, 0, -0.0375, -0.027501, 0, 0.0375, -0.0375, 0.0187482, 0.0274936, -0.0103588, 0.09375, 0, -0.00732674, 0.09375, -0.00732674, -0.027501, 0.0187482, -0.0375, 0.0274936, 0, -0.0375, 0.0274936, 0, 0.0375, -0.027501, 0.0187482, 0.0375, -0.00732674, 0.09375, 0.0073194, 0, 0.09375, -0.0103588, 0.0274936, 0.0187482, -0.0375, 0.0375, 0, -0.027501, 0.0375, 0, 0.0274936, 0.0274936, 0.0187482, 0.0375, 0, 0.09375, 0.0103514, 0.0073194, 0.09375, -0.00732674, 0.0375, 0.0187482, -0.027501, 0.0375, 0.0187482, 0.0274936, 0.0073194, 0.09375, 0.0073194, 0.0103514, 0.09375, 0)
+
+[node name="roadcone" type="RigidBody3D"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("ConvexPolygonShape3D_dd5a4")
+
+[node name="Construction-cone" type="MeshInstance3D" parent="."]
+mesh = ExtResource("1_vx3xn")

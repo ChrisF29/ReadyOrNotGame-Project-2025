@@ -1,0 +1,27 @@
+[gd_scene load_steps=3 format=3 uid="uid://dqil2key4480i"]
+
+[ext_resource type="ArrayMesh" uid="uid://6737g83hgt3k" path="res://maingameassets/buildings/buildingfarm/WaterTower.obj" id="1_174uv"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_6fo7o"]
+size = Vector3(0.0533142, 1.01196, 0.0601807)
+
+[node name="watertank" type="StaticBody3D"]
+
+[node name="WaterTower" type="MeshInstance3D" parent="."]
+mesh = ExtResource("1_174uv")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 1.02776, 2.47342, 1.13739)
+shape = SubResource("BoxShape3D_6fo7o")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="."]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -0.98643, 2.47342, 1.13739)
+shape = SubResource("BoxShape3D_6fo7o")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="."]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -0.98643, 2.47342, -1.14009)
+shape = SubResource("BoxShape3D_6fo7o")
+
+[node name="CollisionShape3D4" type="CollisionShape3D" parent="."]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 1.02021, 2.47342, -1.14009)
+shape = SubResource("BoxShape3D_6fo7o")

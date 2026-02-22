@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://c4r2wh3s6sw55"
+path="res://.godot/imported/televisionAntenna.obj-7940ddeb6902eac43425b1dc5708c8ab.mesh"
+
+[deps]
+
+files=["res://.godot/imported/televisionAntenna.obj-7940ddeb6902eac43425b1dc5708c8ab.mesh"]
+
+source_file="res://insidehouseassets/televisionAntenna.obj"
+dest_files=["res://.godot/imported/televisionAntenna.obj-7940ddeb6902eac43425b1dc5708c8ab.mesh", "res://.godot/imported/televisionAntenna.obj-7940ddeb6902eac43425b1dc5708c8ab.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

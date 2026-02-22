@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://0sypug7iat0y"]
+
+[ext_resource type="ArrayMesh" uid="uid://6wju5cvdojkh" path="res://insidehouseassets/bookcaseOpen.obj" id="1_iv7op"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_13kw4"]
+points = PackedVector3Array(-0.4, 0, 0, 0, 0, 0, -0.4, 0, 0.25, -0.4, 0.88, 0, 0, 0, 0.25, 0, 0.88, 0, -0.4, 0.88, 0.25, 0, 0.88, 0.25)
+
+[node name="bookcasehigh" type="StaticBody3D"]
+
+[node name="BookcaseOpen" type="MeshInstance3D" parent="."]
+mesh = ExtResource("1_iv7op")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("ConvexPolygonShape3D_13kw4")

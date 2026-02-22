@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://tpjieqi232in"]
+
+[ext_resource type="ArrayMesh" uid="uid://dgery486tcqda" path="res://insidehouseassets/kitchenBar.obj" id="1_3344b"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_onxyo"]
+points = PackedVector3Array(0, 0.42, 0.21, 0, 0.389988, 0.21, 0, 0.42, 0, -0.43, 0.42, 0.21, 0, 0.0582146, 0.189999, -0.43, 0.389988, 0.21, 0, 0.389988, 0, -0.43, 0.42, 0, 0, 0, 0.169998, -0.43, 0.0582146, 0.189999, 0, 0.0582146, 0.0199804, -0.43, 0.389988, 0, 0, 0, 0.0399814, -0.43, 0, 0.169998, -0.43, 0.0582146, 0.0199804, -0.43, 0, 0.0399814)
+
+[node name="kitchenbar" type="StaticBody3D"]
+
+[node name="KitchenBar" type="MeshInstance3D" parent="."]
+mesh = ExtResource("1_3344b")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("ConvexPolygonShape3D_onxyo")

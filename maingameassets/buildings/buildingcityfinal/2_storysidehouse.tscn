@@ -1,0 +1,52 @@
+[gd_scene load_steps=9 format=3 uid="uid://ei5hc0pbnbyu"]
+
+[ext_resource type="ArrayMesh" uid="uid://eaynrqdc12fq" path="res://maingameassets/buildings/buildingscity/2Story_Sidehouse.obj" id="1_2w1gs"]
+[ext_resource type="Texture2D" uid="uid://dye4u2qukioju" path="res://maingameassets/buildings/buildingscity/textures/Texture_Yellow.png" id="2_yx58a"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_k7gwp"]
+albedo_texture = ExtResource("2_yx58a")
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_u581x"]
+size = Vector3(2.07394, 2.5976, 2.11499)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_2kw36"]
+size = Vector3(2.07394, 1.24509, 1.59229)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_yn6lw"]
+size = Vector3(0.750332, 0.0690851, 1.59229)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_11c0o"]
+size = Vector3(0.750332, 0.0690851, 1.3938)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ygx2i"]
+size = Vector3(0.112388, 0.270016, 0.559265)
+
+[node name="2storysidehouse" type="StaticBody3D"]
+
+[node name="2StorySidehouse" type="MeshInstance3D" parent="."]
+mesh = ExtResource("1_2w1gs")
+surface_material_override/0 = SubResource("StandardMaterial3D_k7gwp")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.000411987, 1.32314, -0.21521)
+shape = SubResource("BoxShape3D_u581x")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.34457, 0.646883, -0.208496)
+shape = SubResource("BoxShape3D_2kw36")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0111953, 0.0588803, 0.486337)
+shape = SubResource("BoxShape3D_yn6lw")
+
+[node name="CollisionShape3D4" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0111953, 0.108387, 0.387094)
+shape = SubResource("BoxShape3D_11c0o")
+
+[node name="CollisionShape3D5" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.330167, 0.208853, 0.982644)
+shape = SubResource("BoxShape3D_ygx2i")
+
+[node name="CollisionShape3D6" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.316591, 0.208853, 0.982644)
+shape = SubResource("BoxShape3D_ygx2i")

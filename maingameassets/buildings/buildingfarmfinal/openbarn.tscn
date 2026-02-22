@@ -1,0 +1,48 @@
+[gd_scene load_steps=7 format=3 uid="uid://dr54iien5rpgt"]
+
+[ext_resource type="ArrayMesh" uid="uid://dykcrvxmrfogg" path="res://maingameassets/buildings/buildingfarm/OpenBarn.obj" id="1_tgqhw"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_oitt4"]
+size = Vector3(5.48346, 0.25061, 5.61819)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_d35ty"]
+size = Vector3(0.328522, 3.94823, 5.61819)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_v1jgy"]
+size = Vector3(0.328522, 3.94823, 5.5641)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_nukvf"]
+size = Vector3(0.182716, 3.94823, 0.200112)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_cnb2v"]
+size = Vector3(0.182716, 5.69824, 0.91988)
+
+[node name="openbarn" type="StaticBody3D"]
+
+[node name="OpenBarn" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, -2)
+mesh = ExtResource("1_tgqhw")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.995514, 0.0947876, -2.00847)
+shape = SubResource("BoxShape3D_oitt4")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.57298, 1.9436, -2.00847)
+shape = SubResource("BoxShape3D_d35ty")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.55942, 1.9436, -2.00847)
+shape = SubResource("BoxShape3D_d35ty")
+
+[node name="CollisionShape3D4" type="CollisionShape3D" parent="."]
+transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 1.0468, 1.95173, -4.65246)
+shape = SubResource("BoxShape3D_v1jgy")
+
+[node name="CollisionShape3D5" type="CollisionShape3D" parent="."]
+transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 1.01005, 1.95173, 0.54581)
+shape = SubResource("BoxShape3D_nukvf")
+
+[node name="CollisionShape3D6" type="CollisionShape3D" parent="."]
+transform = Transform3D(1.91069e-15, 1, -4.37114e-08, 4.37114e-08, -4.37114e-08, -1, -1, 0, -4.37114e-08, 1.01005, 3.18123, 0.54581)
+shape = SubResource("BoxShape3D_cnb2v")

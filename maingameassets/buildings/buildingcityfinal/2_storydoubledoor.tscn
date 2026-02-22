@@ -1,0 +1,45 @@
+[gd_scene load_steps=8 format=3 uid="uid://8cfcfx5t6wt4"]
+
+[ext_resource type="ArrayMesh" uid="uid://dfn3okagwj1nj" path="res://maingameassets/buildings/buildingscity/2Story_Double.obj" id="1_2pavc"]
+[ext_resource type="Texture2D" uid="uid://dye4u2qukioju" path="res://maingameassets/buildings/buildingscity/textures/Texture_Yellow.png" id="2_m533e"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_osd72"]
+albedo_texture = ExtResource("2_m533e")
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_wyyqh"]
+size = Vector3(2.36279, 2.62373, 2.09131)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_xfcry"]
+size = Vector3(0.989471, 0.0908699, 2.09131)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_3koxe"]
+size = Vector3(0.989471, 0.0908699, 1.93835)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_61eil"]
+size = Vector3(0.0845795, 0.357923, 2.12738)
+
+[node name="2storydoubledoor" type="StaticBody3D"]
+
+[node name="2StoryDouble" type="MeshInstance3D" parent="."]
+mesh = ExtResource("1_2pavc")
+surface_material_override/0 = SubResource("StandardMaterial3D_osd72")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.176025, 1.30236, -0.0222168)
+shape = SubResource("BoxShape3D_wyyqh")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.178085, 0.0359287, 0.380318)
+shape = SubResource("BoxShape3D_xfcry")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.178085, 0.102665, 0.303841)
+shape = SubResource("BoxShape3D_3koxe")
+
+[node name="CollisionShape3D4" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.274361, 0.158567, 0.398354)
+shape = SubResource("BoxShape3D_61eil")
+
+[node name="CollisionShape3D5" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.632437, 0.158567, 0.398354)
+shape = SubResource("BoxShape3D_61eil")

@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://341w7uk0xb0w"]
+
+[ext_resource type="ArrayMesh" uid="uid://bq3ydtks4vda2" path="res://insidehouseassets/table.obj" id="1_pdhsf"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_5a2ft"]
+points = PackedVector3Array(-0.841488, 0, 0, -0.841488, 0, 0.447373, -0.841488, 0.326734, 0, 0, 0, 0, -0.841488, 0.326734, 0.447373, 0, 0, 0.447373, 0, 0.326734, 0, 0, 0.326734, 0.447373)
+
+[node name="table" type="StaticBody3D"]
+
+[node name="Table" type="MeshInstance3D" parent="."]
+mesh = ExtResource("1_pdhsf")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("ConvexPolygonShape3D_5a2ft")

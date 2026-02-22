@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://bjyf8hi4lmkdc"]
+
+[ext_resource type="ArrayMesh" uid="uid://bke3h5ei2q6s6" path="res://insidehouseassets/shower.obj" id="1_mgmcp"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_m2l68"]
+points = PackedVector3Array(0.561792, 1.09403, 0.561792, 0.561792, 1.05891, 0.53514, 0.561737, 1.09403, -1.08927e-05, 0, 1.09403, 0.561792, 0.561792, 0, 0.561792, 0.561792, 0.122832, 0.53514, 0.251971, 0.629155, -0.02, 0, 1.09403, -1.08927e-05, 0.561737, 0, -1.08927e-05, 0, 0, 0.561792, 0.240642, 0.629155, -0.02, 0.251971, 0.534594, -0.02, 0, 0, -1.08927e-05, 0.240642, 0.534594, -0.02)
+
+[node name="shower" type="StaticBody3D"]
+
+[node name="Shower" type="MeshInstance3D" parent="."]
+mesh = ExtResource("1_mgmcp")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("ConvexPolygonShape3D_m2l68")

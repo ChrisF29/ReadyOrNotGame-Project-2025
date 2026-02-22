@@ -1,0 +1,16 @@
+[gd_scene load_steps=3 format=3 uid="uid://xle63it6pvq7"]
+
+[ext_resource type="ArrayMesh" uid="uid://i0eomatd67xt" path="res://maingameassets/buildings/buildingfarm/Barn.obj" id="1_xudpo"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_y48e2"]
+size = Vector3(7.1221, 5.74054, 8.03104)
+
+[node name="smallbarn" type="StaticBody3D"]
+
+[node name="Barn" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -1)
+mesh = ExtResource("1_xudpo")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00450134, 2.84586, -0.999191)
+shape = SubResource("BoxShape3D_y48e2")

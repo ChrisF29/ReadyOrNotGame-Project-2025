@@ -1,0 +1,20 @@
+[gd_scene load_steps=5 format=3 uid="uid://ccw22n7ukqlfk"]
+
+[ext_resource type="ArrayMesh" uid="uid://dm32167esfc0c" path="res://maingameassets/buildings/buildingscity/3Story_Small.obj" id="1_u7npr"]
+[ext_resource type="Texture2D" uid="uid://dye4u2qukioju" path="res://maingameassets/buildings/buildingscity/textures/Texture_Yellow.png" id="2_n0m85"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1uv5p"]
+albedo_texture = ExtResource("2_n0m85")
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_qxkce"]
+size = Vector3(1.81873, 3.79041, 1.8364)
+
+[node name="3story" type="StaticBody3D"]
+
+[node name="3StorySmall" type="MeshInstance3D" parent="."]
+mesh = ExtResource("1_u7npr")
+surface_material_override/0 = SubResource("StandardMaterial3D_1uv5p")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00335693, 1.88306, -0.16954)
+shape = SubResource("BoxShape3D_qxkce")

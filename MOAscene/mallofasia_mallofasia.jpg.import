@@ -1,0 +1,38 @@
+[remap]
+
+importer="texture"
+type="CompressedTexture2D"
+uid="uid://bnrsupr6i6coq"
+path.s3tc="res://.godot/imported/mallofasia_mallofasia.jpg-2f1a7f80cbbf37468a0a72891e7843ee.s3tc.ctex"
+metadata={
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
+}
+generator_parameters={
+"md5": "f9e0cf1ae47be5e54100c88a158eff0f"
+}
+
+[deps]
+
+source_file="res://MOAscene/mallofasia_mallofasia.jpg"
+dest_files=["res://.godot/imported/mallofasia_mallofasia.jpg-2f1a7f80cbbf37468a0a72891e7843ee.s3tc.ctex"]
+
+[params]
+
+compress/mode=2
+compress/high_quality=false
+compress/lossy_quality=0.7
+compress/hdr_compression=1
+compress/normal_map=0
+compress/channel_pack=0
+mipmaps/generate=true
+mipmaps/limit=-1
+roughness/mode=0
+roughness/src_normal=""
+process/fix_alpha_border=true
+process/premult_alpha=false
+process/normal_map_invert_y=false
+process/hdr_as_srgb=false
+process/hdr_clamp_exposure=false
+process/size_limit=0
+detect_3d/compress_to=0

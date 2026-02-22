@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://rfrk8ubijolv"]
+
+[ext_resource type="ArrayMesh" uid="uid://ex58tehgrv10" path="res://insidehouseassets/doorwayFront.obj" id="1_w16cx"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_kwrbh"]
+points = PackedVector3Array(-0.486, 0, -6.34324e-06, -0.423728, 0.476109, -0.01215, 2.98023e-08, 0, -6.34324e-06, -0.486, 0, 0.0890952, -0.486, 1.00943, -6.34324e-06, -0.407553, 0.476109, -0.01215, -0.423728, 0.492315, -0.01215, 2.98023e-08, 0, 0.0890952, -0.346803, 0.484212, -0.01215, 2.98023e-08, 1.00943, -6.34324e-06, -0.4233, 0.476109, 0.10125, -0.486, 1.00943, 0.0890952, -0.346803, 0.492315, -0.01215, -0.407077, 0.476109, 0.10125, 2.98023e-08, 1.00943, 0.0890952, -0.346327, 0.484212, 0.10125, -0.4233, 0.492315, 0.10125, -0.346327, 0.492315, 0.10125)
+
+[node name="outsidedoor" type="StaticBody3D"]
+
+[node name="DoorwayFront" type="MeshInstance3D" parent="."]
+mesh = ExtResource("1_w16cx")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("ConvexPolygonShape3D_kwrbh")

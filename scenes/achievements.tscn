@@ -1,0 +1,250 @@
+[gd_scene load_steps=13 format=3 uid="uid://c42rh6ew3twgb"]
+
+[ext_resource type="Script" uid="uid://caboh5j6pixtx" path="res://scenes/achievements_tab.gd" id="1_2q86a"]
+[ext_resource type="Texture2D" uid="uid://chf2o1cgxpbp7" path="res://mainmenuassets/bg/ChatGPT Image May 22, 2025, 06_01_10 PM.png" id="1_5e7lm"]
+[ext_resource type="FontFile" uid="uid://cheydrsvrtdyj" path="res://mainmenuassets/fonts/BREAK IT.ttf" id="3_ttb8s"]
+[ext_resource type="FontFile" uid="uid://krxmisti5sd8" path="res://mainmenuassets/fonts/Destruction Manual.otf" id="4_uhxyi"]
+[ext_resource type="Texture2D" uid="uid://dmh2urrgb24ww" path="res://mainmenuassets/ui/button_rectangle_gradient.png" id="5_gq3ih"]
+[ext_resource type="Texture2D" uid="uid://cokk63385qa4d" path="res://mainmenuassets/ui/button_rectangle_flat.png" id="6_jnbt2"]
+[ext_resource type="Texture2D" uid="uid://b5b1nmctxs7s1" path="res://mainmenuassets/ui/button_rectangle_gloss.png" id="7_svwer"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_2q86a"]
+texture = ExtResource("1_5e7lm")
+modulate_color = Color(0.572988, 0.572988, 0.572988, 1)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_u6gvo"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_axenr"]
+texture = ExtResource("5_gq3ih")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_x7wsk"]
+texture = ExtResource("6_jnbt2")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_0ivl7"]
+texture = ExtResource("7_svwer")
+
+[node name="AchievementInterface" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_2q86a")
+
+[node name="AchievementsBG" type="Panel" parent="."]
+modulate = Color(0.336608, 0.336608, 0.336608, 1)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_2q86a")
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 0
+offset_left = 416.0
+offset_top = 32.0
+offset_right = 736.0
+offset_bottom = 96.0
+theme_override_fonts/font = ExtResource("3_ttb8s")
+theme_override_font_sizes/font_size = 50
+text = "ACHIEVEMENTS"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BackButton" type="Button" parent="."]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 16.0
+offset_right = 136.0
+offset_bottom = 64.0
+size_flags_vertical = 3
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("4_uhxyi")
+theme_override_font_sizes/font_size = 20
+theme_override_styles/focus = SubResource("StyleBoxEmpty_u6gvo")
+theme_override_styles/hover = SubResource("StyleBoxTexture_axenr")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_x7wsk")
+theme_override_styles/normal = SubResource("StyleBoxTexture_0ivl7")
+text = "Back
+"
+
+[node name="NextButton" type="Button" parent="."]
+layout_mode = 0
+offset_left = 1016.0
+offset_top = 16.0
+offset_right = 1136.0
+offset_bottom = 64.0
+size_flags_vertical = 3
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("4_uhxyi")
+theme_override_font_sizes/font_size = 20
+theme_override_styles/focus = SubResource("StyleBoxEmpty_u6gvo")
+theme_override_styles/hover = SubResource("StyleBoxTexture_axenr")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_x7wsk")
+theme_override_styles/normal = SubResource("StyleBoxTexture_0ivl7")
+text = "NExt"
+
+[node name="BrgyTibayPanel" type="HBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.111
+anchor_top = 0.198
+anchor_right = 0.889
+anchor_bottom = 0.346
+offset_left = 0.127991
+offset_top = -24.304
+offset_right = -0.128052
+offset_bottom = 7.79199
+
+[node name="BrgyTibayTitle" type="Label" parent="BrgyTibayPanel"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("4_uhxyi")
+theme_override_font_sizes/font_size = 50
+text = "Brgy Tibay"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="GridContainer" type="GridContainer" parent="BrgyTibayPanel"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/h_separation = 10
+theme_override_constants/v_separation = 10
+columns = 6
+
+[node name="TextureRect" type="TextureRect" parent="BrgyTibayPanel/GridContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+expand_mode = 3
+stretch_mode = 5
+
+[node name="TextureRect2" type="TextureRect" parent="BrgyTibayPanel/GridContainer"]
+custom_minimum_size = Vector2(128, 128)
+layout_mode = 2
+expand_mode = 3
+stretch_mode = 6
+
+[node name="TextureRect3" type="TextureRect" parent="BrgyTibayPanel/GridContainer"]
+custom_minimum_size = Vector2(128, 128)
+layout_mode = 2
+expand_mode = 3
+stretch_mode = 6
+
+[node name="TextureRect4" type="TextureRect" parent="BrgyTibayPanel/GridContainer"]
+custom_minimum_size = Vector2(128, 128)
+layout_mode = 2
+expand_mode = 3
+stretch_mode = 6
+
+[node name="MOA" type="HBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.111
+anchor_top = 0.198
+anchor_right = 0.889
+anchor_bottom = 0.346
+offset_left = 0.127991
+offset_top = 159.696
+offset_right = -0.128052
+offset_bottom = 191.792
+
+[node name="MOATitle" type="Label" parent="MOA"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("4_uhxyi")
+theme_override_font_sizes/font_size = 50
+text = "MOA"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="GridContainer" type="GridContainer" parent="MOA"]
+layout_mode = 2
+theme_override_constants/h_separation = 10
+theme_override_constants/v_separation = 10
+columns = 4
+
+[node name="TextureRect" type="TextureRect" parent="MOA/GridContainer"]
+custom_minimum_size = Vector2(128, 128)
+layout_mode = 2
+expand_mode = 3
+stretch_mode = 6
+
+[node name="TextureRect2" type="TextureRect" parent="MOA/GridContainer"]
+custom_minimum_size = Vector2(128, 128)
+layout_mode = 2
+expand_mode = 3
+stretch_mode = 6
+
+[node name="TextureRect3" type="TextureRect" parent="MOA/GridContainer"]
+custom_minimum_size = Vector2(128, 128)
+layout_mode = 2
+expand_mode = 3
+stretch_mode = 6
+
+[node name="TextureRect4" type="TextureRect" parent="MOA/GridContainer"]
+custom_minimum_size = Vector2(128, 128)
+layout_mode = 2
+expand_mode = 3
+stretch_mode = 6
+
+[node name="Taal" type="HBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.111
+anchor_top = 0.198
+anchor_right = 0.889
+anchor_bottom = 0.346
+offset_left = 0.127991
+offset_top = 351.696
+offset_right = -0.128052
+offset_bottom = 383.792
+
+[node name="TaalTitle" type="Label" parent="Taal"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("4_uhxyi")
+theme_override_font_sizes/font_size = 50
+text = "Taal"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="GridContainer" type="GridContainer" parent="Taal"]
+layout_mode = 2
+theme_override_constants/h_separation = 10
+theme_override_constants/v_separation = 10
+columns = 4
+
+[node name="TextureRect" type="TextureRect" parent="Taal/GridContainer"]
+custom_minimum_size = Vector2(128, 128)
+layout_mode = 2
+expand_mode = 3
+stretch_mode = 6
+
+[node name="TextureRect2" type="TextureRect" parent="Taal/GridContainer"]
+custom_minimum_size = Vector2(128, 128)
+layout_mode = 2
+expand_mode = 3
+stretch_mode = 6
+
+[node name="TextureRect3" type="TextureRect" parent="Taal/GridContainer"]
+custom_minimum_size = Vector2(128, 128)
+layout_mode = 2
+expand_mode = 3
+stretch_mode = 6
+
+[node name="TextureRect4" type="TextureRect" parent="Taal/GridContainer"]
+custom_minimum_size = Vector2(128, 128)
+layout_mode = 2
+expand_mode = 3
+stretch_mode = 6
+
+[connection signal="pressed" from="BackButton" to="." method="_on_back_button_pressed"]
+[connection signal="pressed" from="NextButton" to="." method="_on_next_button_pressed"]

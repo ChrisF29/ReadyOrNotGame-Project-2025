@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://bkfwu2pt1tkdc"]
+
+[ext_resource type="ArrayMesh" uid="uid://c5ow7n5nknkqs" path="res://maingameassets/roads/road-driveway-single.obj" id="1_um46u"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_mhep6"]
+points = PackedVector3Array(-0.5, 0, -0.5, -0.5, 0, 0.5, -0.5, 0.02, -0.5, 0.5, 0, -0.5, -0.5, 0.02, 0.5, 0.5, 0, 0.5, 0.5, 0.02, -0.5, 0.5, 0.02, 0.5)
+
+[node name="drivewayroad" type="StaticBody3D"]
+
+[node name="Road-driveway-single" type="MeshInstance3D" parent="."]
+mesh = ExtResource("1_um46u")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("ConvexPolygonShape3D_mhep6")

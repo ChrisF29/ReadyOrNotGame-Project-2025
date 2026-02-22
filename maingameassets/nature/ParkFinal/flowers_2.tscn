@@ -1,0 +1,16 @@
+[gd_scene load_steps=3 format=3 uid="uid://bnqoirtqk0xcy"]
+
+[ext_resource type="PackedScene" uid="uid://buk7dx81gyaki" path="res://maingameassets/nature/environment/Flower_4_Group.gltf" id="1_s0ck1"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_s0ck1"]
+height = 2.46612
+
+[node name="flower2" type="StaticBody3D"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+shape = SubResource("CapsuleShape3D_s0ck1")
+
+[node name="Flower_4_Group2" parent="." instance=ExtResource("1_s0ck1")]
+
+[editable path="Flower_4_Group2"]

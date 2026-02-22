@@ -1,0 +1,230 @@
+[gd_scene load_steps=16 format=3 uid="uid://dv87y0eulp0s4"]
+
+[ext_resource type="Script" uid="uid://d0m6um22c8ovk" path="res://scripts/Credits.gd" id="1_mah5v"]
+[ext_resource type="Texture2D" uid="uid://dgqh0lewevp5h" path="res://mainmenuassets/bg/ChatGPT Image Jul 8, 2025, 03_46_31 PM.png" id="2_ih6pn"]
+[ext_resource type="FontFile" uid="uid://krxmisti5sd8" path="res://mainmenuassets/fonts/Destruction Manual.otf" id="2_mah5v"]
+[ext_resource type="Texture2D" uid="uid://dmh2urrgb24ww" path="res://mainmenuassets/ui/button_rectangle_gradient.png" id="3_kyhnv"]
+[ext_resource type="Texture2D" uid="uid://2a8lopvxviik" path="res://mainmenuassets/bg/May_22__2025__06_24_31_PM-removebg-preview.png" id="3_ooihk"]
+[ext_resource type="Texture2D" uid="uid://cokk63385qa4d" path="res://mainmenuassets/ui/button_rectangle_flat.png" id="4_ooihk"]
+[ext_resource type="Texture2D" uid="uid://b5b1nmctxs7s1" path="res://mainmenuassets/ui/button_rectangle_gloss.png" id="5_ih6pn"]
+[ext_resource type="Texture2D" uid="uid://dlbuff0cv3xtl" path="res://mainmenuassets/bg/ChatGPT Image Jun 30, 2025, 11_43_32 PM.png" id="5_ooihk"]
+[ext_resource type="Texture2D" uid="uid://b1xyxam2ta5dm" path="res://mainmenuassets/bg/godot-seeklogo.png" id="6_ih6pn"]
+[ext_resource type="FontFile" uid="uid://cheydrsvrtdyj" path="res://mainmenuassets/fonts/BREAK IT.ttf" id="10_7lgdl"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_7lgdl"]
+texture = ExtResource("2_ih6pn")
+modulate_color = Color(0.572988, 0.572988, 0.572988, 1)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_c6kru"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_qbfqv"]
+texture = ExtResource("3_kyhnv")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_x5q3x"]
+texture = ExtResource("4_ooihk")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_nmdnh"]
+texture = ExtResource("5_ih6pn")
+
+[node name="Credits" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_mah5v")
+
+[node name="CreditsBG" type="Panel" parent="."]
+modulate = Color(1, 1, 1, 0.47451)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_7lgdl")
+
+[node name="ScrollContainer" type="ScrollContainer" parent="."]
+layout_mode = 0
+offset_left = 192.0
+offset_top = 64.0
+offset_right = 960.0
+offset_bottom = 584.0
+horizontal_scroll_mode = 0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ScrollContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="GameTitle" type="TextureRect" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+texture = ExtResource("3_ooihk")
+stretch_mode = 3
+
+[node name="BroughtBy" type="Label" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 6
+theme_override_fonts/font = ExtResource("2_mah5v")
+theme_override_font_sizes/font_size = 40
+text = "A Game by:
+
+StormForge Studios
+"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="DevelopedBy" type="Label" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 6
+theme_override_fonts/font = ExtResource("2_mah5v")
+theme_override_font_sizes/font_size = 40
+text = "Developed By:
+
+Chris Ferrer
+"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="GameEngine" type="Label" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 6
+theme_override_fonts/font = ExtResource("2_mah5v")
+theme_override_font_sizes/font_size = 40
+text = "Game Engine Used:
+
+Godot
+"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MusicBy" type="Label" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 6
+theme_override_fonts/font = ExtResource("2_mah5v")
+theme_override_font_sizes/font_size = 40
+text = "Sound by:
+
+pixabay.com
+freesound.org
+"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="GameAssets" type="Label" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 6
+theme_override_fonts/font = ExtResource("2_mah5v")
+theme_override_font_sizes/font_size = 40
+text = "Game Assets By:
+
+Chris Ferrer
+quaternius.com
+kenney.nl
+cgtrader.com
+free3d.com
+syntystore.com
+sketchfab.com
+polyhaven.com
+assetstore.unity.com
+"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Animations" type="Label" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 6
+theme_override_fonts/font = ExtResource("2_mah5v")
+theme_override_font_sizes/font_size = 40
+text = "Animations By:
+
+Chris Ferrer
+mixamo.com
+nilooy.github.io
+"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TeamMembers" type="Label" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 6
+theme_override_fonts/font = ExtResource("2_mah5v")
+theme_override_font_sizes/font_size = 40
+text = "Team Members:
+
+Augustin Piñon
+Chris Ferrer
+Deal Rafuson
+Renier Piol
+"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="StormForgeStudios" type="TextureRect" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+texture = ExtResource("5_ooihk")
+expand_mode = 5
+
+[node name="Godot4" type="TextureRect" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+texture = ExtResource("6_ih6pn")
+expand_mode = 5
+
+[node name="ClosingSpace" type="Label" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 6
+theme_override_fonts/font = ExtResource("2_mah5v")
+theme_override_font_sizes/font_size = 40
+text = "
+
+
+
+
+
+
+
+
+
+
+
+"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BackButton" type="Button" parent="."]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 16.0
+offset_right = 136.0
+offset_bottom = 64.0
+size_flags_vertical = 3
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_mah5v")
+theme_override_font_sizes/font_size = 20
+theme_override_styles/focus = SubResource("StyleBoxEmpty_c6kru")
+theme_override_styles/hover = SubResource("StyleBoxTexture_qbfqv")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_x5q3x")
+theme_override_styles/normal = SubResource("StyleBoxTexture_nmdnh")
+text = "Back
+"
+
+[node name="VersionLabel" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_left = 928.0
+offset_top = 600.0
+offset_right = -8.0
+offset_bottom = 648.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("10_7lgdl")
+theme_override_font_sizes/font_size = 30
+text = "beta release 3.5.16"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="pressed" from="BackButton" to="." method="_on_back_button_pressed"]

@@ -1,0 +1,9 @@
+[gd_resource type="Sky" load_steps=3 format=3 uid="uid://cnix6kl5f8iij"]
+
+[ext_resource type="Texture2D" uid="uid://barhtosbfapdc" path="res://resources/mud_road_puresky_4k.exr" id="1_4t82j"]
+
+[sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_g6qhv"]
+panorama = ExtResource("1_4t82j")
+
+[resource]
+sky_material = SubResource("PanoramaSkyMaterial_g6qhv")

@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://cdg0iy1q3db55"]
+
+[ext_resource type="ArrayMesh" uid="uid://co5l3kxdkr2i0" path="res://maingameassets/roads/road-crossroad.obj" id="1_bx2l6"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_xrhqq"]
+points = PackedVector3Array(-0.5, 0, -0.5, -0.5, 0, 0.5, -0.5, 0.02, -0.5, 0.5, 0, -0.5, -0.5, 0.02, 0.5, 0.5, 0, 0.5, 0.5, 0.02, -0.5, 0.5, 0.02, 0.5)
+
+[node name="crossroad" type="StaticBody3D"]
+
+[node name="Road-crossroad" type="MeshInstance3D" parent="."]
+mesh = ExtResource("1_bx2l6")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("ConvexPolygonShape3D_xrhqq")

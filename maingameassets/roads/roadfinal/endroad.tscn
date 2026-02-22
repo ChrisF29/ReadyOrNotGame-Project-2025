@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://dqpi7hakjd8g6"]
+
+[ext_resource type="ArrayMesh" uid="uid://b4gwvsyryui5k" path="res://maingameassets/roads/road-end.obj" id="1_s8cv2"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_wjpx7"]
+points = PackedVector3Array(-0.5, 0, -0.5, -0.5, 0, 0.5, -0.5, 0.02, -0.5, 0.5, 0, -0.5, -0.5, 0.02, 0.5, 0.5, 0, 0.5, 0.5, 0.02, -0.5, 0.5, 0.02, 0.5)
+
+[node name="endroad" type="StaticBody3D"]
+
+[node name="Road-end" type="MeshInstance3D" parent="."]
+mesh = ExtResource("1_s8cv2")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("ConvexPolygonShape3D_wjpx7")

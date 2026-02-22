@@ -1,0 +1,16 @@
+[gd_scene load_steps=3 format=3 uid="uid://c2bc2x2rdqwjr"]
+
+[ext_resource type="ArrayMesh" uid="uid://cp1ki6q88wooq" path="res://MOAscene/MOAassets/Fence/uploads_files_5192118_Free+Fence.obj" id="1_4yjfr"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_ekx83"]
+points = PackedVector3Array(-0.037918, 0, -3.33564, -0.037918, 3.55426, -3.33564, 0.0379106, 0, -3.33564, -0.037918, 0, 3.33499, 0.0379106, 3.55426, -3.33564, -0.037918, 3.55426, 3.33564, 0.0379106, 0, 3.33499, -0.037918, 3.47806, 3.33564, 0.0379106, 3.55426, 3.33564, 0.0379106, 3.47806, 3.33564)
+
+[node name="Fence" type="StaticBody3D"]
+
+[node name="UploadsFiles5192118Free+fence" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.5, 0, 0, 0, 1, 0, 0, 0)
+mesh = ExtResource("1_4yjfr")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.5, 0, 0, 0, 1, 0, 0, 0)
+shape = SubResource("ConvexPolygonShape3D_ekx83")

@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://ddm523y8r2am"
+path="res://.godot/imported/var1.obj-99978240b003a645971f49f040a77097.mesh"
+
+[deps]
+
+files=["res://.godot/imported/var1.obj-99978240b003a645971f49f040a77097.mesh"]
+
+source_file="res://MOAscene/MOAassets/Nature/var1.obj"
+dest_files=["res://.godot/imported/var1.obj-99978240b003a645971f49f040a77097.mesh", "res://.godot/imported/var1.obj-99978240b003a645971f49f040a77097.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

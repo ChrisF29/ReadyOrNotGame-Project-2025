@@ -1,0 +1,18 @@
+[gd_scene load_steps=3 format=3 uid="uid://c17r8uyc8bavn"]
+
+[ext_resource type="ArrayMesh" uid="uid://corho4io1kxa6" path="res://insidehouseassets/lampSquareCeiling.obj" id="1_cxkkg"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_16jw1"]
+points = PackedVector3Array(-0.12, 0, 0, -0.12, 0, 0.12, -0.12, 0.149986, 0, 7.45058e-09, 0, 0, 7.45058e-09, 0, 0.12, -0.12, 0.149986, 0.12, -0.0991856, 0.23, 0.0208144, 7.45058e-09, 0.149986, 0, 7.45058e-09, 0.149986, 0.12, -0.0991856, 0.23, 0.0991738, -0.0208262, 0.23, 0.0208144, -0.0208262, 0.23, 0.0991738)
+
+[node name="lampceiling" type="StaticBody3D"]
+
+[node name="LampSquareCeiling" type="MeshInstance3D" parent="."]
+mesh = ExtResource("1_cxkkg")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("ConvexPolygonShape3D_16jw1")
+
+[node name="OmniLight3D" type="OmniLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0575584, -0.025322, 0.0536751)
+omni_range = 10.0

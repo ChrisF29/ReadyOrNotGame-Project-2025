@@ -1,0 +1,33 @@
+[gd_scene load_steps=8 format=3 uid="uid://uyjqmicwxdf6"]
+
+[ext_resource type="ArrayMesh" uid="uid://c4v8hn4agkue6" path="res://resources/Lootables/Obj_Mask_M95.obj" id="1_htcun"]
+[ext_resource type="Script" uid="uid://ca88q6yfqyjuh" path="res://scripts/Lootables/loot_item.gd" id="1_ivqw1"]
+[ext_resource type="Texture2D" uid="uid://cvbq7sss6ek43" path="res://resources/Lootables/Obj_Uv_Mask.png" id="2_ivqw1"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_52dby"]
+albedo_texture = ExtResource("2_ivqw1")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_h2dem"]
+albedo_texture = ExtResource("2_ivqw1")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_vxwf2"]
+albedo_texture = ExtResource("2_ivqw1")
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_52dby"]
+radius = 2.36972
+
+[node name="Area3D" type="Area3D"]
+script = ExtResource("1_ivqw1")
+item_id = "n_95_mask"
+
+[node name="ObjMaskM95" type="MeshInstance3D" parent="."]
+transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 0.57768, 1, -0.233941)
+mesh = ExtResource("1_htcun")
+skeleton = NodePath("")
+surface_material_override/0 = SubResource("StandardMaterial3D_52dby")
+surface_material_override/1 = SubResource("StandardMaterial3D_h2dem")
+surface_material_override/2 = SubResource("StandardMaterial3D_vxwf2")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.71961, 0)
+shape = SubResource("SphereShape3D_52dby")

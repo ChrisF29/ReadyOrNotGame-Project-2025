@@ -1,0 +1,16 @@
+[gd_scene load_steps=3 format=3 uid="uid://fn602fmb2erh"]
+
+[ext_resource type="ArrayMesh" uid="uid://dxbqy1txhi4n1" path="res://maingameassets/roads/road-crossing.obj" id="1_p7rd0"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_2aleb"]
+points = PackedVector3Array(-0.5, 0, -0.5, -0.5, 0, 0.5, -0.5, 0.02, -0.5, 0.5, 0, -0.5, -0.5, 0.02, 0.5, 0.5, 0, 0.5, 0.5, 0.02, -0.5, 0.5, 0.02, 0.5)
+
+[node name="roadpedxing" type="StaticBody3D"]
+
+[node name="Road-crossing" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0175171, 0, 0.0362549)
+mesh = ExtResource("1_p7rd0")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0175171, 0, 0.0362549)
+shape = SubResource("ConvexPolygonShape3D_2aleb")

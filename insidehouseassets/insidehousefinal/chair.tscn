@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://4cjh5uuu43tp"]
+
+[ext_resource type="ArrayMesh" uid="uid://dgq6gsm2xxfc" path="res://insidehouseassets/chairCushion.obj" id="1_7cqy7"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_5ldtt"]
+points = PackedVector3Array(-0.2, 0, 0, 0, 0, 0, -0.2, 0, 0.2, -0.2, 0.239996, 0, 0, 0, 0.2, 0, 0.239996, 0, -0.2, 0.46, 0.2, -0.2, 0.46, 0.159984, 0, 0.46, 0.2, 0, 0.46, 0.159984)
+
+[node name="chair" type="StaticBody3D"]
+
+[node name="ChairCushion" type="MeshInstance3D" parent="."]
+mesh = ExtResource("1_7cqy7")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("ConvexPolygonShape3D_5ldtt")

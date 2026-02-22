@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://bupv4unfmoe6b"]
+
+[ext_resource type="ArrayMesh" uid="uid://bmlxr05hyho1" path="res://insidehouseassets/floorFull.obj" id="1_efene"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_tmikl"]
+points = PackedVector3Array(-1, 0, 0, -1, 0.05, 0, 0, 0, 0, -1, 0, 1, -1, 0.05, 1, 0, 0.05, 0, 0, 0, 1, 0, 0.05, 1)
+
+[node name="floor" type="StaticBody3D"]
+
+[node name="FloorFull" type="MeshInstance3D" parent="."]
+mesh = ExtResource("1_efene")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("ConvexPolygonShape3D_tmikl")

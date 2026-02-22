@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://b8yg6dhols1vy"]
+
+[ext_resource type="ArrayMesh" uid="uid://bla04iaplaepb" path="res://maingameassets/roads/road-side-exit.obj" id="1_cd5im"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_0oye5"]
+points = PackedVector3Array(0.5, 0.02, 0.499872, -0.5, 0.02, 0.499872, 0.5, -9.32817e-14, 0.499872, 0.5, 0.02, -0.81, -0.5, -9.32817e-14, 0.499872, -0.5, 0.02, -0.500196, 0.5, -9.32817e-14, -0.81, -9.78708e-05, 0.02, -0.81, -0.5, -9.32817e-14, -0.500196, -0.330462, 0.02, -0.659971, -9.78708e-05, -9.32817e-14, -0.81, -0.0154659, 0.02, -0.808974, -0.330462, -9.32817e-14, -0.659971, -0.300998, 0.02, -0.687027, -0.0154659, -9.32817e-14, -0.808974, -0.0474746, 0.02, -0.806409, -0.300998, -9.32817e-14, -0.687027, -0.269871, 0.02, -0.71216, -0.0474746, -9.32817e-14, -0.806409, -0.0882929, 0.02, -0.7991, -0.269871, -9.32817e-14, -0.71216, -0.237079, 0.02, -0.735113, -0.0882929, -9.32817e-14, -0.7991, -0.127937, 0.02, -0.787944, -0.237079, -9.32817e-14, -0.735113, -0.202428, 0.02, -0.755502, -0.127937, -9.32817e-14, -0.787944, -0.166014, 0.02, -0.773326, -0.202428, -9.32817e-14, -0.755502, -0.166014, -9.32817e-14, -0.773326)
+
+[node name="roadsideexit" type="StaticBody3D"]
+
+[node name="Road-side-exit" type="MeshInstance3D" parent="."]
+mesh = ExtResource("1_cd5im")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("ConvexPolygonShape3D_0oye5")

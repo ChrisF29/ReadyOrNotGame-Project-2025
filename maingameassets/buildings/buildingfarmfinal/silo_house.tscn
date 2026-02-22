@@ -1,0 +1,23 @@
+[gd_scene load_steps=4 format=3 uid="uid://dxgvynsu1w1q2"]
+
+[ext_resource type="ArrayMesh" uid="uid://ipgy3nej5ltm" path="res://maingameassets/buildings/buildingfarm/Silo_House.obj" id="1_6jmhd"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_cnoig"]
+height = 1.72522
+radius = 0.369141
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ovljh"]
+size = Vector3(0.36377, 0.644043, 0.364258)
+
+[node name="SiloHouse" type="StaticBody3D"]
+
+[node name="SiloHouse" type="MeshInstance3D" parent="."]
+mesh = ExtResource("1_6jmhd")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 0, 4.33176, 0)
+shape = SubResource("CylinderShape3D_cnoig")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="."]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -2.38251, 1.53888, 0)
+shape = SubResource("BoxShape3D_ovljh")

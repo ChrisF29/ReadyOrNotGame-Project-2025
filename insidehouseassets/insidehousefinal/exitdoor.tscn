@@ -1,0 +1,24 @@
+[gd_scene load_steps=4 format=3 uid="uid://ds1ars1y6f53p"]
+
+[ext_resource type="ArrayMesh" uid="uid://ex58tehgrv10" path="res://insidehouseassets/doorwayFront.obj" id="1_ttubu"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ttubu"]
+size = Vector3(0.51416, 1, 0.125)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_myg8n"]
+points = PackedVector3Array(-0.486, 0, -6.34324e-06, -0.423728, 0.476109, -0.01215, 2.98023e-08, 0, -6.34324e-06, -0.486, 0, 0.0890952, -0.486, 1.00943, -6.34324e-06, -0.407553, 0.476109, -0.01215, -0.423728, 0.492315, -0.01215, 2.98023e-08, 0, 0.0890952, -0.346803, 0.484212, -0.01215, 2.98023e-08, 1.00943, -6.34324e-06, -0.4233, 0.476109, 0.10125, -0.486, 1.00943, 0.0890952, -0.346803, 0.492315, -0.01215, -0.407077, 0.476109, 0.10125, 2.98023e-08, 1.00943, 0.0890952, -0.346327, 0.484212, 0.10125, -0.4233, 0.492315, 0.10125, -0.346327, 0.492315, 0.10125)
+
+[node name="exitdoor" type="StaticBody3D"]
+
+[node name="DoorwayFront" type="MeshInstance3D" parent="."]
+mesh = ExtResource("1_ttubu")
+
+[node name="door_area" type="Area3D" parent="DoorwayFront"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.140545, 0.505867, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="DoorwayFront/door_area"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.379178, 0, 0.0471091)
+shape = SubResource("BoxShape3D_ttubu")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("ConvexPolygonShape3D_myg8n")

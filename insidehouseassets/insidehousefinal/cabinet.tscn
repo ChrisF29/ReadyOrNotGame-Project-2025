@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://cca8f3is2yuti"]
+
+[ext_resource type="ArrayMesh" uid="uid://d2b2dqr8r61yp" path="res://insidehouseassets/bookcaseClosedDoors.obj" id="1_sbwvq"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_c6hha"]
+points = PackedVector3Array(-0.4, 0, 0, 0, 0, 0, -0.4, 0, 0.25, -0.4, 0.85, 0, 0, 0, 0.25, 0, 0.85, 0, -0.4, 0.85, 0.25, 0, 0.85, 0.25)
+
+[node name="cabinet" type="StaticBody3D"]
+
+[node name="BookcaseClosedDoors" type="MeshInstance3D" parent="."]
+mesh = ExtResource("1_sbwvq")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("ConvexPolygonShape3D_c6hha")

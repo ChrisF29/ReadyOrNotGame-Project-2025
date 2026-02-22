@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://chapcaq2jiksr"]
+
+[ext_resource type="ArrayMesh" uid="uid://cteb8r3hgvsdt" path="res://insidehouseassets/wall.obj" id="1_bwore"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_5ixqb"]
+points = PackedVector3Array(-1, 0, 0, -1, 0, 0.05, -1, 1.28941, 0, 0, 0, 0, 0, 0, 0.05, -1, 1.28941, 0.05, 0, 1.28941, 0, 0, 1.28941, 0.05)
+
+[node name="wall" type="StaticBody3D"]
+
+[node name="Wall" type="MeshInstance3D" parent="."]
+mesh = ExtResource("1_bwore")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("ConvexPolygonShape3D_5ixqb")

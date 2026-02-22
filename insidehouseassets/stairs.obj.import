@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://5uxh66xceo1j"
+path="res://.godot/imported/stairs.obj-4f045a153a9f19a04540a2d8d6a6e636.mesh"
+
+[deps]
+
+files=["res://.godot/imported/stairs.obj-4f045a153a9f19a04540a2d8d6a6e636.mesh"]
+
+source_file="res://insidehouseassets/stairs.obj"
+dest_files=["res://.godot/imported/stairs.obj-4f045a153a9f19a04540a2d8d6a6e636.mesh", "res://.godot/imported/stairs.obj-4f045a153a9f19a04540a2d8d6a6e636.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

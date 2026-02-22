@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://bq42d2wbm3sdm"
+path="res://.godot/imported/bedDouble.obj-9c4455891aac88da8f3bc11fd3430cec.mesh"
+
+[deps]
+
+files=["res://.godot/imported/bedDouble.obj-9c4455891aac88da8f3bc11fd3430cec.mesh"]
+
+source_file="res://insidehouseassets/bedDouble.obj"
+dest_files=["res://.godot/imported/bedDouble.obj-9c4455891aac88da8f3bc11fd3430cec.mesh", "res://.godot/imported/bedDouble.obj-9c4455891aac88da8f3bc11fd3430cec.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

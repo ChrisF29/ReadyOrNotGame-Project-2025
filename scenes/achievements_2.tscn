@@ -1,0 +1,127 @@
+[gd_scene load_steps=14 format=3 uid="uid://coq4srfvnfkmo"]
+
+[ext_resource type="Script" uid="uid://bnnfla1bogdo2" path="res://scripts/achievements2.gd" id="1_2mpho"]
+[ext_resource type="Texture2D" uid="uid://chf2o1cgxpbp7" path="res://mainmenuassets/bg/ChatGPT Image May 22, 2025, 06_01_10 PM.png" id="1_36b6h"]
+[ext_resource type="FontFile" uid="uid://cheydrsvrtdyj" path="res://mainmenuassets/fonts/BREAK IT.ttf" id="2_2mpho"]
+[ext_resource type="FontFile" uid="uid://krxmisti5sd8" path="res://mainmenuassets/fonts/Destruction Manual.otf" id="4_p8b5e"]
+[ext_resource type="Texture2D" uid="uid://dmh2urrgb24ww" path="res://mainmenuassets/ui/button_rectangle_gradient.png" id="5_5im0l"]
+[ext_resource type="Texture2D" uid="uid://cokk63385qa4d" path="res://mainmenuassets/ui/button_rectangle_flat.png" id="6_vd58v"]
+[ext_resource type="Texture2D" uid="uid://b5b1nmctxs7s1" path="res://mainmenuassets/ui/button_rectangle_gloss.png" id="7_25qae"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_cworp"]
+texture = ExtResource("1_36b6h")
+modulate_color = Color(0.572988, 0.572988, 0.572988, 1)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_jugqt"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_gmmhp"]
+texture = ExtResource("5_5im0l")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_u7kkl"]
+texture = ExtResource("6_vd58v")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_oh8x5"]
+texture = ExtResource("7_25qae")
+
+[sub_resource type="Environment" id="Environment_u7kkl"]
+glow_enabled = true
+glow_bloom = 1.0
+
+[node name="AchievementsInterface" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_2mpho")
+
+[node name="AchievementsBG" type="Panel" parent="."]
+modulate = Color(0.336608, 0.336608, 0.336608, 1)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_cworp")
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 0
+offset_left = 416.0
+offset_top = 32.0
+offset_right = 736.0
+offset_bottom = 96.0
+theme_override_fonts/font = ExtResource("2_2mpho")
+theme_override_font_sizes/font_size = 50
+text = "ACHIEVEMENTS"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Previous" type="Button" parent="."]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 16.0
+offset_right = 136.0
+offset_bottom = 64.0
+size_flags_vertical = 3
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("4_p8b5e")
+theme_override_font_sizes/font_size = 20
+theme_override_styles/focus = SubResource("StyleBoxEmpty_jugqt")
+theme_override_styles/hover = SubResource("StyleBoxTexture_gmmhp")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_u7kkl")
+theme_override_styles/normal = SubResource("StyleBoxTexture_oh8x5")
+text = "Previous"
+
+[node name="10x_survivedBadge" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 224.0
+offset_top = 296.0
+offset_right = 416.0
+offset_bottom = 488.0
+expand_mode = 1
+
+[node name="20x_survivedBadge" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 480.0
+offset_top = 296.0
+offset_right = 672.0
+offset_bottom = 488.0
+expand_mode = 1
+
+[node name="30x_survivedBadge" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 736.0
+offset_top = 296.0
+offset_right = 928.0
+offset_bottom = 488.0
+expand_mode = 1
+
+[node name="survivorBadge" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 480.0
+offset_top = 88.0
+offset_right = 672.0
+offset_bottom = 280.0
+expand_mode = 1
+
+[node name="TotalSurviveLabel" type="Label" parent="."]
+layout_mode = 0
+offset_left = 384.0
+offset_top = 512.0
+offset_right = 768.0
+offset_bottom = 576.0
+theme_override_fonts/font = ExtResource("4_p8b5e")
+theme_override_font_sizes/font_size = 40
+text = "Total Survive Count: "
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_u7kkl")
+
+[connection signal="pressed" from="Previous" to="." method="_on_previous_pressed"]

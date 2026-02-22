@@ -1,0 +1,42 @@
+[gd_scene load_steps=8 format=3 uid="uid://be5h4ohnavug8"]
+
+[ext_resource type="ArrayMesh" uid="uid://beg83t427h18x" path="res://maingameassets/buildings/buildingsnormal/Flat.obj" id="1_veg8i"]
+[ext_resource type="Texture2D" uid="uid://ir66vw4w2jyk" path="res://maingameassets/buildings/buildingsnormal/HouseTexture2.png" id="2_ersbb"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1qyte"]
+albedo_texture = ExtResource("2_ersbb")
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_n5783"]
+size = Vector3(2.00417, 3.00763, 1.74654)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_roc2s"]
+size = Vector3(2.17752, 0.177027, 1.90438)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_2puk2"]
+size = Vector3(0.838082, 0.0805116, 0.912153)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_w7f47"]
+size = Vector3(0.637353, 0.0805116, 0.896384)
+
+[node name="apartment2" type="StaticBody3D"]
+
+[node name="Flat" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.167505, 0, -0.0987246)
+mesh = ExtResource("1_veg8i")
+surface_material_override/0 = SubResource("StandardMaterial3D_1qyte")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.166084, 1.65164, -0.104801)
+shape = SubResource("BoxShape3D_n5783")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.166955, 0.0814352, -0.09872)
+shape = SubResource("BoxShape3D_roc2s")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.159535, 0.0331776, 0.649067)
+shape = SubResource("BoxShape3D_2puk2")
+
+[node name="CollisionShape3D4" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.162928, 0.0983771, 0.556213)
+shape = SubResource("BoxShape3D_w7f47")

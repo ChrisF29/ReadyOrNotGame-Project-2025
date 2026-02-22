@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://do6smnnwr4ohp"]
+
+[ext_resource type="ArrayMesh" uid="uid://b38pei16aw067" path="res://insidehouseassets/tableCoffeeGlass.obj" id="1_18ukg"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_a7asl"]
+points = PackedVector3Array(-0.2, -3.60956e-16, -0.1, -0.2, -3.60956e-16, 0.3, -0.2, 0.23, -0.1, 0.460996, -3.60956e-16, -0.1, -0.2, 0.23, 0.3, 0.460996, -3.60956e-16, 0.3, 0.460996, 0.23, -0.1, 0.460996, 0.23, 0.3)
+
+[node name="coffeetable" type="StaticBody3D"]
+
+[node name="TableCoffeeGlass" type="MeshInstance3D" parent="."]
+mesh = ExtResource("1_18ukg")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("ConvexPolygonShape3D_a7asl")

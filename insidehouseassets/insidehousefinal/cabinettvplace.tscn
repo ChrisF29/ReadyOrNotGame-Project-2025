@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://b641edsxqb6vy"]
+
+[ext_resource type="ArrayMesh" uid="uid://ccyeeg4c2ci8c" path="res://insidehouseassets/cabinetTelevisionDoors.obj" id="1_3pb3s"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_qf1s4"]
+points = PackedVector3Array(0, 0.31, 0.25, 0, 0, 0.25, 0, 0.31, -2.34926e-05, -0.8, 0.31, 0.25, 0, 0, -2.34926e-05, -0.8, 0, 0.25, -0.364996, 0.15409, -0.01, -0.8, 0.31, -2.34926e-05, -0.364996, 0.137977, -0.01, -0.8, 0, -2.34926e-05, -0.435082, 0.15409, -0.01, -0.435082, 0.137977, -0.01)
+
+[node name="cabinettvplace" type="StaticBody3D"]
+
+[node name="CabinetTelevisionDoors" type="MeshInstance3D" parent="."]
+mesh = ExtResource("1_3pb3s")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("ConvexPolygonShape3D_qf1s4")

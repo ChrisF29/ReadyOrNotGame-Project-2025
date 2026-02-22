@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://b7hpijyv2hko6"]
+
+[ext_resource type="ArrayMesh" uid="uid://c0j8fcnhex6ng" path="res://maingameassets/roads/road-slant-flat-high.obj" id="1_g67e5"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_4whqp"]
+points = PackedVector3Array(-0.5, 0, -0.5, -0.5, 0.019953, -0.5, 0.5, 0.499996, -0.5, -0.5, 0, 0.5, -0.5, 0.019953, 0.5, 0.5, 0.52, -0.5, 0.5, 0.499996, 0.5, 0.5, 0.52, 0.5)
+
+[node name="roadslant" type="StaticBody3D"]
+
+[node name="Road-slant-flat-high" type="MeshInstance3D" parent="."]
+mesh = ExtResource("1_g67e5")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("ConvexPolygonShape3D_4whqp")

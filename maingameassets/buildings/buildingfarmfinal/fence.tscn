@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3 uid="uid://okcoghvwfeju"]
+
+[ext_resource type="ArrayMesh" uid="uid://ca0au6u7r0007" path="res://maingameassets/buildings/buildingfarm/Fence.obj" id="1_5uass"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_5uass"]
+size = Vector3(5.94675, 1.10352, 0.202393)
+
+[node name="fence" type="StaticBody3D"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.00279236, 0.543945, 0.0020752)
+shape = SubResource("BoxShape3D_5uass")
+
+[node name="Fence" type="MeshInstance3D" parent="."]
+mesh = ExtResource("1_5uass")

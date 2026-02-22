@@ -1,0 +1,22 @@
+[gd_scene load_steps=5 format=3 uid="uid://cotwv315gbx70"]
+
+[ext_resource type="ArrayMesh" uid="uid://c63xrc3s1k3pm" path="res://maingameassets/buildings/buildingsnormal/House4.obj" id="1_aj13v"]
+[ext_resource type="Texture2D" uid="uid://6pw7ve5jceor" path="res://maingameassets/buildings/buildingsnormal/HouseTexture4.png" id="2_pwd7k"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_aj13v"]
+size = Vector3(2.04096, 1, 1.31384)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_g0qfe"]
+albedo_texture = ExtResource("2_pwd7k")
+
+[node name="House4" type="StaticBody3D"]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 0, 0, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.242671, 0.485323, 0.219942)
+shape = SubResource("BoxShape3D_aj13v")
+
+[node name="House4" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.304803, 0, 0.219329)
+mesh = ExtResource("1_aj13v")
+surface_material_override/0 = SubResource("StandardMaterial3D_g0qfe")

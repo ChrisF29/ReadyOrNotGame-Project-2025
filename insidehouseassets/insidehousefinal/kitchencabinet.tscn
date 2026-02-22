@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://44cm0k4me0ji"]
+
+[ext_resource type="ArrayMesh" uid="uid://byerr0p4uvhqc" path="res://insidehouseassets/kitchenCabinet.obj" id="1_svf3h"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_j11n7"]
+points = PackedVector3Array(0, 0.45, 0.45, 0, 0.45, 0.419959, -0.43, 0.45, 0.45, 0, 0, 0.45, -0.43, 0.45, 0.419959, 0, 0.419959, 0, -0.43, 0, 0.45, 0, 0, 0.0399961, -0.43, 0.419959, 0, 0, 0.389962, 0, -0.43, 0, 0.0399961, 0, 0.0582322, 0.019998, -0.43, 0.389962, 0, -0.277842, 0.30279, 0, -0.43, 0.0582322, 0.019998, -0.357814, 0.30279, 0)
+
+[node name="kitchencabinet" type="StaticBody3D"]
+
+[node name="KitchenCabinet" type="MeshInstance3D" parent="."]
+mesh = ExtResource("1_svf3h")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("ConvexPolygonShape3D_j11n7")

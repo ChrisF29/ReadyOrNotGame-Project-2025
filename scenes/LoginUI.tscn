@@ -1,0 +1,115 @@
+[gd_scene load_steps=12 format=3 uid="uid://bkpdjoe4oi42b"]
+
+[ext_resource type="Script" uid="uid://bmr46d757rqnm" path="res://scripts/login_ui.gd" id="1_xdk02"]
+[ext_resource type="Texture2D" uid="uid://chf2o1cgxpbp7" path="res://mainmenuassets/bg/ChatGPT Image May 22, 2025, 06_01_10 PM.png" id="2_bkf4b"]
+[ext_resource type="Texture2D" uid="uid://2a8lopvxviik" path="res://mainmenuassets/bg/May_22__2025__06_24_31_PM-removebg-preview.png" id="3_n3w1b"]
+[ext_resource type="Texture2D" uid="uid://dmh2urrgb24ww" path="res://mainmenuassets/ui/button_rectangle_gradient.png" id="4_2o2ku"]
+[ext_resource type="Texture2D" uid="uid://cokk63385qa4d" path="res://mainmenuassets/ui/button_rectangle_flat.png" id="5_o8j74"]
+[ext_resource type="Texture2D" uid="uid://b5b1nmctxs7s1" path="res://mainmenuassets/ui/button_rectangle_gloss.png" id="6_hfl7u"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_cg0f3"]
+texture = ExtResource("2_bkf4b")
+modulate_color = Color(0.572988, 0.572988, 0.572988, 1)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_88o5n"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ior56"]
+texture = ExtResource("4_2o2ku")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_327bp"]
+texture = ExtResource("5_o8j74")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_n7t67"]
+texture = ExtResource("6_hfl7u")
+
+[node name="LoginUI" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_xdk02")
+
+[node name="MainMenuBG" type="Panel" parent="."]
+modulate = Color(0.336608, 0.336608, 0.336608, 1)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_cg0f3")
+
+[node name="GameTitle" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.228
+anchor_right = 0.5
+anchor_bottom = 0.228
+offset_left = -304.0
+offset_top = -155.744
+offset_right = 308.0
+offset_bottom = 252.256
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3_n3w1b")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 0
+offset_left = 384.0
+offset_top = 384.0
+offset_right = 768.0
+offset_bottom = 640.0
+
+[node name="UsernameInput" type="LineEdit" parent="VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+placeholder_text = "Username"
+
+[node name="PasswordInput" type="LineEdit" parent="VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+placeholder_text = "Password"
+secret = true
+
+[node name="HBoxContainer" type="VBoxContainer" parent="VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="LoginButton" type="Button" parent="VBoxContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 20
+theme_override_styles/focus = SubResource("StyleBoxEmpty_88o5n")
+theme_override_styles/hover = SubResource("StyleBoxTexture_ior56")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_327bp")
+theme_override_styles/normal = SubResource("StyleBoxTexture_n7t67")
+text = "Login"
+
+[node name="RegisterButton" type="Button" parent="VBoxContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 20
+theme_override_styles/focus = SubResource("StyleBoxEmpty_88o5n")
+theme_override_styles/hover = SubResource("StyleBoxTexture_ior56")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_327bp")
+theme_override_styles/normal = SubResource("StyleBoxTexture_n7t67")
+text = "Register on the website"
+
+[node name="Label" type="Label" parent="VBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+horizontal_alignment = 1
+vertical_alignment = 1

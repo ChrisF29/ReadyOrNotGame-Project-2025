@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://ci0rgb28egs6y"]
+
+[ext_resource type="ArrayMesh" uid="uid://buquqg2ycvnnq" path="res://insidehouseassets/desk.obj" id="1_1h4be"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_lpp54"]
+points = PackedVector3Array(-0.154711, 0.291203, -0.0123, -0.714482, 0, -1.18231e-05, -0.724475, 0.35438, -0.0100344, -0.154711, 0.307571, -0.0123, -0.122214, 0.291203, -0.0123, -0.714482, 0, 0.369977, -6.52671e-05, 0, -1.18231e-05, -0.724475, 0.35438, 0.379962, -0.724475, 0.384408, -0.0100344, -0.122214, 0.307571, -0.0123, 0.00999993, 0.35438, -0.0100344, -6.52671e-05, 0, 0.369977, -0.724475, 0.384408, 0.379962, 0.00999993, 0.35438, 0.379962, 0.00999993, 0.384408, -0.0100344, 0.00999993, 0.384408, 0.379962)
+
+[node name="desk" type="StaticBody3D"]
+
+[node name="Desk" type="MeshInstance3D" parent="."]
+mesh = ExtResource("1_1h4be")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("ConvexPolygonShape3D_lpp54")

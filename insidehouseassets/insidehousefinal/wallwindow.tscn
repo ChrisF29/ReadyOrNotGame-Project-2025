@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://decq7l2ujvlwn"]
+
+[ext_resource type="ArrayMesh" uid="uid://bbx3mo5kftqjf" path="res://insidehouseassets/wallWindowSlide.obj" id="1_asx8w"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_x1ouo"]
+points = PackedVector3Array(-1, 0, -4.86523e-06, -0.737079, 0.342958, -0.01955, 0, 0, -4.86523e-06, -1, 0, 0.0499961, -1, 1.28941, -4.86523e-06, -0.263019, 0.342958, -0.01955, -0.737079, 1.1065, -0.01955, 0, 0, 0.0499961, 0, 1.28941, -4.86523e-06, -0.737079, 0.342958, 0.06955, -1, 1.28941, 0.0499961, -0.263019, 1.1065, -0.01955, -0.263019, 0.342958, 0.06955, 0, 1.28941, 0.0499961, -0.737079, 1.1065, 0.06955, -0.263019, 1.1065, 0.06955)
+
+[node name="wallwindow" type="StaticBody3D"]
+
+[node name="WallWindowSlide" type="MeshInstance3D" parent="."]
+mesh = ExtResource("1_asx8w")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("ConvexPolygonShape3D_x1ouo")

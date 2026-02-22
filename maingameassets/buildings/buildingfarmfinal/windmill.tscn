@@ -1,0 +1,49 @@
+[gd_scene load_steps=5 format=3 uid="uid://cngu8yf1tdque"]
+
+[ext_resource type="ArrayMesh" uid="uid://chrbgnfuykv21" path="res://maingameassets/buildings/buildingfarm/Windmill.obj" id="1_e7lao"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_8dhry"]
+size = Vector3(0.200989, 3.12097, 0.210999)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ih0p0"]
+size = Vector3(0.175186, 2.01852, 0.175323)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_788gm"]
+size = Vector3(0.175186, 1.8618, 0.175323)
+
+[node name="windmill" type="StaticBody3D"]
+
+[node name="Windmill" type="MeshInstance3D" parent="."]
+mesh = ExtResource("1_e7lao")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.924373, 1.55246, 0.865855)
+shape = SubResource("BoxShape3D_8dhry")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.935981, 1.55246, 0.859545)
+shape = SubResource("BoxShape3D_8dhry")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.935981, 1.55246, -0.851203)
+shape = SubResource("BoxShape3D_8dhry")
+
+[node name="CollisionShape3D4" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.929995, 1.55246, -0.851203)
+shape = SubResource("BoxShape3D_8dhry")
+
+[node name="CollisionShape3D5" type="CollisionShape3D" parent="."]
+transform = Transform3D(-4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0, 0, 1, 0.0102549, 0.89262, -0.833365)
+shape = SubResource("BoxShape3D_ih0p0")
+
+[node name="CollisionShape3D6" type="CollisionShape3D" parent="."]
+transform = Transform3D(-4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0, 0, 1, 0.0102549, 0.89262, 0.828712)
+shape = SubResource("BoxShape3D_ih0p0")
+
+[node name="CollisionShape3D7" type="CollisionShape3D" parent="."]
+transform = Transform3D(1.91069e-15, 4.37114e-08, -1, 1, -4.37114e-08, 0, -4.37114e-08, -1, -4.37114e-08, 0.896208, 0.89262, -0.00660259)
+shape = SubResource("BoxShape3D_788gm")
+
+[node name="CollisionShape3D8" type="CollisionShape3D" parent="."]
+transform = Transform3D(1.91069e-15, 4.37114e-08, -1, 1, -4.37114e-08, 0, -4.37114e-08, -1, -4.37114e-08, -0.903863, 0.89262, -0.00660259)
+shape = SubResource("BoxShape3D_788gm")

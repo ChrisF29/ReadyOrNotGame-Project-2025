@@ -1,0 +1,9 @@
+[gd_resource type="Sky" load_steps=3 format=3 uid="uid://c1dyj521fqbcf"]
+
+[ext_resource type="Texture2D" uid="uid://c22h8aw8noj8y" path="res://resources/overcast_soil_puresky_4k.exr" id="1_yjm0r"]
+
+[sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_yjm0r"]
+panorama = ExtResource("1_yjm0r")
+
+[resource]
+sky_material = SubResource("PanoramaSkyMaterial_yjm0r")

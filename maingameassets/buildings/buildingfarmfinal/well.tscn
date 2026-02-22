@@ -1,0 +1,16 @@
+[gd_scene load_steps=3 format=3 uid="uid://cmx41g1ul04yw"]
+
+[ext_resource type="ArrayMesh" uid="uid://dt2lcdh56wjkw" path="res://maingameassets/buildings/buildingfarm/Well.obj" id="1_sxlvp"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_utjue"]
+height = 2.06006
+radius = 0.686523
+
+[node name="well" type="StaticBody3D"]
+
+[node name="Well" type="MeshInstance3D" parent="."]
+mesh = ExtResource("1_sxlvp")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.03735, 0)
+shape = SubResource("CylinderShape3D_utjue")

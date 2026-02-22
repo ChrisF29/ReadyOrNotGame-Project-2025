@@ -1,0 +1,299 @@
+[gd_scene load_steps=17 format=3 uid="uid://beluim3ietq02"]
+
+[ext_resource type="Texture2D" uid="uid://chf2o1cgxpbp7" path="res://mainmenuassets/bg/ChatGPT Image May 22, 2025, 06_01_10 PM.png" id="1_8ln24"]
+[ext_resource type="Texture2D" uid="uid://dmh2urrgb24ww" path="res://mainmenuassets/ui/button_rectangle_gradient.png" id="1_bqqt6"]
+[ext_resource type="Script" uid="uid://c72t0d7vf1ekd" path="res://main_menu.gd" id="1_rtw2f"]
+[ext_resource type="Texture2D" uid="uid://cokk63385qa4d" path="res://mainmenuassets/ui/button_rectangle_flat.png" id="2_wu84c"]
+[ext_resource type="Texture2D" uid="uid://b5b1nmctxs7s1" path="res://mainmenuassets/ui/button_rectangle_gloss.png" id="3_8ln24"]
+[ext_resource type="Texture2D" uid="uid://2a8lopvxviik" path="res://mainmenuassets/bg/May_22__2025__06_24_31_PM-removebg-preview.png" id="5_rtw2f"]
+[ext_resource type="Script" uid="uid://qmgaonrqr6jr" path="res://scripts/audio_control.gd" id="7_tbmy8"]
+[ext_resource type="AudioStream" uid="uid://cdvoo0jdrdglv" path="res://Sounds/BGM.wav" id="8_jk1qb"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_8ln24"]
+texture = ExtResource("1_8ln24")
+modulate_color = Color(0.572988, 0.572988, 0.572988, 1)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_8ln24"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_rtw2f"]
+texture = ExtResource("1_bqqt6")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_oa1go"]
+texture = ExtResource("2_wu84c")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_tbmy8"]
+texture = ExtResource("3_8ln24")
+
+[sub_resource type="StyleBoxLine" id="StyleBoxLine_rtw2f"]
+color = Color(1, 1, 1, 1)
+grow_begin = -5.0
+grow_end = -5.0
+thickness = 5
+
+[sub_resource type="StyleBoxLine" id="StyleBoxLine_oa1go"]
+color = Color(0.76385, 0.589641, 0.119458, 1)
+grow_begin = -5.0
+grow_end = -5.0
+thickness = 6
+
+[sub_resource type="StyleBoxLine" id="StyleBoxLine_tbmy8"]
+color = Color(0.76385, 0.589641, 0.119458, 1)
+grow_begin = -5.0
+grow_end = -5.0
+thickness = 6
+
+[node name="MainMenu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_rtw2f")
+
+[node name="MainMenuBG" type="Panel" parent="."]
+modulate = Color(0.336608, 0.336608, 0.336608, 1)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_8ln24")
+
+[node name="GameTitle" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.228
+anchor_right = 0.5
+anchor_bottom = 0.228
+offset_left = -304.0
+offset_top = -155.744
+offset_right = 308.0
+offset_bottom = 252.256
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("5_rtw2f")
+
+[node name="MainMenuButtons" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.889
+anchor_right = 0.5
+anchor_bottom = 0.889
+offset_left = -128.0
+offset_top = -192.072
+offset_right = 128.0
+offset_bottom = 39.928
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/separation = 5
+
+[node name="StartGame" type="Button" parent="MainMenuButtons"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 20
+theme_override_styles/focus = SubResource("StyleBoxEmpty_8ln24")
+theme_override_styles/hover = SubResource("StyleBoxTexture_rtw2f")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_oa1go")
+theme_override_styles/normal = SubResource("StyleBoxTexture_tbmy8")
+text = "Start Game"
+
+[node name="Achievements" type="Button" parent="MainMenuButtons"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 20
+theme_override_styles/focus = SubResource("StyleBoxEmpty_8ln24")
+theme_override_styles/hover = SubResource("StyleBoxTexture_rtw2f")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_oa1go")
+theme_override_styles/normal = SubResource("StyleBoxTexture_tbmy8")
+text = "Achievements"
+
+[node name="Options" type="Button" parent="MainMenuButtons"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 20
+theme_override_styles/focus = SubResource("StyleBoxEmpty_8ln24")
+theme_override_styles/hover = SubResource("StyleBoxTexture_rtw2f")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_oa1go")
+theme_override_styles/normal = SubResource("StyleBoxTexture_tbmy8")
+text = "Options"
+
+[node name="About" type="Button" parent="MainMenuButtons"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 20
+theme_override_styles/focus = SubResource("StyleBoxEmpty_8ln24")
+theme_override_styles/hover = SubResource("StyleBoxTexture_rtw2f")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_oa1go")
+theme_override_styles/normal = SubResource("StyleBoxTexture_tbmy8")
+text = "About"
+
+[node name="Quit" type="Button" parent="MainMenuButtons"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 20
+theme_override_styles/focus = SubResource("StyleBoxEmpty_8ln24")
+theme_override_styles/hover = SubResource("StyleBoxTexture_rtw2f")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_oa1go")
+theme_override_styles/normal = SubResource("StyleBoxTexture_tbmy8")
+text = "Quit"
+
+[node name="Options" type="Panel" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -256.0
+offset_top = -204.0
+offset_right = 256.0
+offset_bottom = 180.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="OptionsLabel" type="Label" parent="Options"]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 64.0
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 40
+text = "Options"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MusicLabel" type="Label" parent="Options"]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 0.167
+anchor_right = 1.0
+anchor_bottom = 0.333
+offset_top = -0.128006
+offset_bottom = 0.127998
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 30
+text = "Music"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="SFXLabel" type="Label" parent="Options"]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 0.375
+anchor_right = 1.0
+anchor_bottom = 0.542
+offset_top = 32.0
+offset_bottom = 31.872
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 30
+text = "SFX"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Back" type="Button" parent="Options"]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -64.0
+offset_top = -72.0
+offset_right = 64.0
+offset_bottom = -16.0
+grow_horizontal = 2
+grow_vertical = 0
+size_flags_vertical = 3
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 20
+theme_override_styles/focus = SubResource("StyleBoxEmpty_8ln24")
+theme_override_styles/hover = SubResource("StyleBoxTexture_rtw2f")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_oa1go")
+theme_override_styles/normal = SubResource("StyleBoxTexture_tbmy8")
+text = "Back"
+
+[node name="MusicControl" type="HSlider" parent="Options"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.312
+anchor_right = 0.5
+anchor_bottom = 0.312
+offset_left = -192.0
+offset_top = 8.192
+offset_right = 192.0
+offset_bottom = 40.192
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/slider = SubResource("StyleBoxLine_rtw2f")
+theme_override_styles/grabber_area = SubResource("StyleBoxLine_oa1go")
+theme_override_styles/grabber_area_highlight = SubResource("StyleBoxLine_tbmy8")
+max_value = 1.0
+step = 0.05
+value = 0.5
+script = ExtResource("7_tbmy8")
+audio_bus_name = "Music"
+
+[node name="SFXControl" type="HSlider" parent="Options"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.312
+anchor_right = 0.5
+anchor_bottom = 0.312
+offset_left = -192.0
+offset_top = 112.192
+offset_right = 192.0
+offset_bottom = 144.192
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/slider = SubResource("StyleBoxLine_rtw2f")
+theme_override_styles/grabber_area = SubResource("StyleBoxLine_oa1go")
+theme_override_styles/grabber_area_highlight = SubResource("StyleBoxLine_tbmy8")
+value = 50.0
+script = ExtResource("7_tbmy8")
+audio_bus_name = "SFX"
+
+[node name="Sounds" type="Node" parent="."]
+
+[node name="BGM" type="AudioStreamPlayer" parent="Sounds"]
+stream = ExtResource("8_jk1qb")
+autoplay = true
+bus = &"Music"
+
+[connection signal="pressed" from="MainMenuButtons/StartGame" to="." method="_on_start_game_pressed"]
+[connection signal="pressed" from="MainMenuButtons/Achievements" to="." method="_on_achievements_pressed"]
+[connection signal="pressed" from="MainMenuButtons/Options" to="." method="_on_options_pressed"]
+[connection signal="pressed" from="MainMenuButtons/About" to="." method="_on_about_pressed"]
+[connection signal="pressed" from="MainMenuButtons/Quit" to="." method="_on_quit_pressed"]
+[connection signal="pressed" from="Options/Back" to="." method="_on_back_options_pressed"]
+[connection signal="value_changed" from="Options/MusicControl" to="Options/MusicControl" method="_on_value_changed"]
+[connection signal="value_changed" from="Options/SFXControl" to="Options/SFXControl" method="_on_value_changed"]
