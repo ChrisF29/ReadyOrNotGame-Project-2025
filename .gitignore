@@ -1,3 +1,15 @@
 # Godot 4+ specific ignores
 .godot/
 /android/
+
+# Large files excluded from Git (over GitHub's 100 MB limit)
+*.exe
+*.rar
+*.zip
+ReadyOrNot/
+ReadyOrNot.rar
+
+# Large 3D/texture assets (should be distributed separately or via LFS)
+TaalScene/Buildings/uploads_files_4928752_arc.glb
+MOAscene/MOAassets/Vehicles/ship_18.glb
+MOAscene/MOAassets/Buildings/BldgFinal/restau_2.tscn
